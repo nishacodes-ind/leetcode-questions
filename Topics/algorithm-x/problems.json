@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "algorithm-x",
+    "name": "Algorithm X",
+    "tagId": "95488"
+  },
+  "updatedAt": "2026-12-16T21:47:40.995Z",
+  "problems": [
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0037-sudoku-solver.cpp",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.cpp",
+          "sha": "6d08f86751f59fda38326c2a9bdd5016ca12f0ea",
+          "lastSyncedAt": "2026-12-16T21:47:40.995Z"
+        }
+      ]
+    }
+  ]
+}
