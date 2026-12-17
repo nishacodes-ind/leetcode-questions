@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T21:25:48.822Z",
+  "updatedAt": "2026-12-16T21:31:52.455Z",
   "problems": [
     {
       "frontendId": "462",
@@ -184,6 +184,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.cpp",
           "sha": "857656f125e8ca212a0a9bb3efc19f152bb087d6",
           "lastSyncedAt": "2026-12-16T21:16:40.485Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3731-find-missing-elements.cpp",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
+          "sha": "a852ccb553dd77212d37a8a5f8eadb4026ae6bb6",
+          "lastSyncedAt": "2026-12-16T21:31:52.455Z"
         }
       ]
     }
