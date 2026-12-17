@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T21:15:20.218Z",
+  "updatedAt": "2026-12-16T21:19:23.394Z",
   "problems": [
     {
       "frontendId": "1477",
@@ -64,6 +64,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
           "lastSyncedAt": "2026-12-16T21:06:28.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2904",
+      "title": "Shortest and Lexicographically Smallest Beautiful String",
+      "slug": "shortest-and-lexicographically-smallest-beautiful-string",
+      "problemName": "2904-shortest-and-lexicographically-smallest-beautiful-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/",
+      "folderPath": "2904-shortest-and-lexicographically-smallest-beautiful-string/",
+      "readmePath": "2904-shortest-and-lexicographically-smallest-beautiful-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2904-shortest-and-lexicographically-smallest-beautiful-string.cpp",
+          "path": "2904-shortest-and-lexicographically-smallest-beautiful-string/2904-shortest-and-lexicographically-smallest-beautiful-string.cpp",
+          "sha": "8c740f5f4d88816e457ac969d09d6d73e9262cdb",
+          "lastSyncedAt": "2026-12-16T21:19:23.394Z"
         }
       ]
     }
