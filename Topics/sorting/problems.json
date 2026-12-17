@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T00:44:27.364Z",
+  "updatedAt": "2026-12-17T12:43:51.461Z",
   "problems": [
     {
       "frontendId": "15",
@@ -63,7 +63,7 @@
           "filename": "0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "b8bedef92d742b73a5d2f7abfaa4ac2a32a71b06",
-          "lastSyncedAt": "2026-12-16T21:07:25.445Z"
+          "lastSyncedAt": "2026-12-17T12:43:51.461Z"
         }
       ]
     },
