@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:51:43.762Z",
+  "updatedAt": "2026-12-16T21:52:15.460Z",
   "problems": [
     {
       "frontendId": "11",
@@ -184,6 +184,26 @@
           "path": "0078-subsets/0078-subsets.cpp",
           "sha": "5a4643f5f5ee6e4d6161b7e9cc29a617d27caf94",
           "lastSyncedAt": "2026-12-16T21:49:01.485Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "81",
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "problemName": "0081-search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+      "folderPath": "0081-search-in-rotated-sorted-array-ii/",
+      "readmePath": "0081-search-in-rotated-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0081-search-in-rotated-sorted-array-ii.cpp",
+          "path": "0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.cpp",
+          "sha": "9117d031e0311f3aa99ed8257d8f6bdb8799b6ff",
+          "lastSyncedAt": "2026-12-16T21:52:15.460Z"
         }
       ]
     },
