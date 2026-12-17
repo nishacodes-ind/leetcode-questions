@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T21:33:46.535Z",
+  "updatedAt": "2026-12-16T21:47:20.670Z",
   "problems": [
     {
       "frontendId": "114",
@@ -44,6 +44,26 @@
           "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.cpp",
           "sha": "14c52b0a5adbe41543a960e586a16ad074a25f68",
           "lastSyncedAt": "2026-12-16T21:23:00.339Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0141-linked-list-cycle.cpp",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.cpp",
+          "sha": "fb8a12292a05dbd44a1a0be39b9575620a1d2d69",
+          "lastSyncedAt": "2026-12-16T21:47:20.670Z"
         }
       ]
     }
