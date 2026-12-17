@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T21:10:21.095Z",
+  "updatedAt": "2026-12-16T21:10:42.218Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "0027-remove-element/0027-remove-element.cpp",
           "sha": "16139d73ba853a9f2f067eb598b0551c5daaab77",
           "lastSyncedAt": "2026-12-16T21:09:39.102Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "962",
+      "title": "Maximum Width Ramp",
+      "slug": "maximum-width-ramp",
+      "problemName": "0962-maximum-width-ramp",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-width-ramp/",
+      "folderPath": "0962-maximum-width-ramp/",
+      "readmePath": "0962-maximum-width-ramp/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0962-maximum-width-ramp.cpp",
+          "path": "0962-maximum-width-ramp/0962-maximum-width-ramp.cpp",
+          "sha": "52f98afef1f992943adc270450c752c49a9bba09",
+          "lastSyncedAt": "2026-12-16T21:10:42.218Z"
         }
       ]
     },
