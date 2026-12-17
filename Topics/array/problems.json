@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:48:36.389Z",
+  "updatedAt": "2026-12-16T21:49:01.485Z",
   "problems": [
     {
       "frontendId": "26",
@@ -124,6 +124,26 @@
           "path": "0051-n-queens/0051-n-queens.cpp",
           "sha": "2542a75a7711cdbd542b927eec05798ee65e58ae",
           "lastSyncedAt": "2026-12-16T21:48:09.632Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "0078-subsets/",
+      "readmePath": "0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0078-subsets.cpp",
+          "path": "0078-subsets/0078-subsets.cpp",
+          "sha": "5a4643f5f5ee6e4d6161b7e9cc29a617d27caf94",
+          "lastSyncedAt": "2026-12-16T21:49:01.485Z"
         }
       ]
     },
