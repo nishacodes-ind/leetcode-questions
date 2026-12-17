@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:10:59.965Z",
+  "updatedAt": "2026-12-16T21:11:48.617Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.cpp",
           "sha": "cfb4d51dd33b224fc049d1cbdbd92d328a23ab43",
           "lastSyncedAt": "2026-12-16T21:08:36.362Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0344-reverse-string.cpp",
+          "path": "0344-reverse-string/0344-reverse-string.cpp",
+          "sha": "40288a23123ba375143f4693ecf0e86096967b96",
+          "lastSyncedAt": "2026-12-16T21:11:48.617Z"
         }
       ]
     },
