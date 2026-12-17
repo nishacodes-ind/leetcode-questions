@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:18:49.501Z",
+  "updatedAt": "2026-12-16T21:19:45.829Z",
   "problems": [
     {
       "frontendId": "462",
@@ -84,6 +84,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.cpp",
           "sha": "43750e00624e309d3653aa0be06a5e5e88cb6d46",
           "lastSyncedAt": "2026-12-16T21:15:41.872Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1872-stone-game-viii.cpp",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.cpp",
+          "sha": "417106230298e0b89b220689dc536c8618639a95",
+          "lastSyncedAt": "2026-12-16T21:19:45.829Z"
         }
       ]
     },
