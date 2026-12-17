@@ -5,7 +5,7 @@
     "name": "Minimax",
     "tagId": "35"
   },
-  "updatedAt": "2026-12-16T21:26:55.495Z",
+  "updatedAt": "2026-12-16T21:32:39.143Z",
   "problems": [
     {
       "frontendId": "1140",
@@ -24,6 +24,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.cpp",
           "sha": "9d8ee2f77462c3a7f5c892ed3ecef161582dc887",
           "lastSyncedAt": "2026-12-16T21:26:55.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1406-stone-game-iii.cpp",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.cpp",
+          "sha": "735d5bff0a968b1edb271551ae158826d4ddfbca",
+          "lastSyncedAt": "2026-12-16T21:32:39.143Z"
         }
       ]
     },
