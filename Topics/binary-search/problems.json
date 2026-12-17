@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T13:02:23.075Z",
+  "updatedAt": "2026-12-17T13:04:02.701Z",
   "problems": [
     {
       "frontendId": "33",
@@ -343,7 +343,7 @@
           "filename": "2333-minimum-sum-of-squared-difference.cpp",
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
           "sha": "206a9a298928d76cac4c2d6af32662556e40c74e",
-          "lastSyncedAt": "2026-12-17T12:49:52.968Z"
+          "lastSyncedAt": "2026-12-17T13:04:02.701Z"
         }
       ]
     },
