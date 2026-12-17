@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-16T21:34:32.392Z",
+  "updatedAt": "2026-12-16T21:38:18.175Z",
   "problems": [
     {
       "frontendId": "94",
@@ -204,6 +204,26 @@
           "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp",
           "sha": "89e10943ebb81f031bef3407e7acffb8fdaca773",
           "lastSyncedAt": "2026-12-16T21:23:23.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "662",
+      "title": "Maximum Width of Binary Tree",
+      "slug": "maximum-width-of-binary-tree",
+      "problemName": "0662-maximum-width-of-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+      "folderPath": "0662-maximum-width-of-binary-tree/",
+      "readmePath": "0662-maximum-width-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0662-maximum-width-of-binary-tree.cpp",
+          "path": "0662-maximum-width-of-binary-tree/0662-maximum-width-of-binary-tree.cpp",
+          "sha": "ad3d9b9af71eadc1c871fc6385b9f9d1b2dcf81a",
+          "lastSyncedAt": "2026-12-16T21:38:18.175Z"
         }
       ]
     },
