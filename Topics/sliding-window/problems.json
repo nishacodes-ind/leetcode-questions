@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T21:24:53.858Z",
+  "updatedAt": "2026-12-16T21:40:09.315Z",
   "problems": [
+    {
+      "frontendId": "992",
+      "title": "Subarrays with K Different Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "problemName": "0992-subarrays-with-k-different-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "folderPath": "0992-subarrays-with-k-different-integers/",
+      "readmePath": "0992-subarrays-with-k-different-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0992-subarrays-with-k-different-integers.cpp",
+          "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
+          "sha": "ead097dcad3bbd1634693e0f573168a777a2e66a",
+          "lastSyncedAt": "2026-12-16T21:40:09.315Z"
+        }
+      ]
+    },
     {
       "frontendId": "1477",
       "title": "Find Two Non-overlapping Sub-arrays Each With Target Sum",
