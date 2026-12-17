@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T21:43:10.364Z",
+  "updatedAt": "2026-12-16T21:45:01.918Z",
   "problems": [
     {
       "frontendId": "36",
@@ -44,6 +44,26 @@
           "path": "0835-image-overlap/0835-image-overlap.cpp",
           "sha": "f644c4f5a3a3dea1047c309755616d7ef1f6b8a7",
           "lastSyncedAt": "2026-12-16T21:16:28.877Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1260-shift-2d-grid.cpp",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.cpp",
+          "sha": "143fd8704e5c02663220a6e9132058d16d28cdc1",
+          "lastSyncedAt": "2026-12-16T21:45:01.918Z"
         }
       ]
     },
