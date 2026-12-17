@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:48:09.632Z",
+  "updatedAt": "2026-12-16T21:48:21.378Z",
   "problems": [
     {
       "frontendId": "22",
@@ -84,6 +84,26 @@
           "path": "0113-path-sum-ii/0113-path-sum-ii.cpp",
           "sha": "530a6417861f713618c1035ea23d560f2eee86b9",
           "lastSyncedAt": "2026-12-16T21:21:50.488Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "problemName": "0131-palindrome-partitioning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+      "folderPath": "0131-palindrome-partitioning/",
+      "readmePath": "0131-palindrome-partitioning/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0131-palindrome-partitioning.cpp",
+          "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.cpp",
+          "sha": "8c3be35812ae87bf2adacc5c74124a5a943d346f",
+          "lastSyncedAt": "2026-12-16T21:48:21.378Z"
         }
       ]
     },
