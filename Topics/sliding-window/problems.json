@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T21:49:26.756Z",
+  "updatedAt": "2026-12-16T21:50:31.778Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "030ff468a362f4628cbac89b04008a44ac63433d",
           "lastSyncedAt": "2026-12-16T21:43:26.000Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "0076-minimum-window-substring/",
+      "readmePath": "0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0076-minimum-window-substring.cpp",
+          "path": "0076-minimum-window-substring/0076-minimum-window-substring.cpp",
+          "sha": "352e6706a018cc4722a1741a765847790a9d1c6a",
+          "lastSyncedAt": "2026-12-16T21:50:31.778Z"
         }
       ]
     },
