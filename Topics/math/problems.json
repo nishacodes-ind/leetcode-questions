@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:38:38.869Z",
+  "updatedAt": "2026-12-16T21:39:53.537Z",
   "problems": [
     {
       "frontendId": "462",
@@ -364,6 +364,26 @@
           "path": "3348-smallest-divisible-digit-product-ii/3348-smallest-divisible-digit-product-ii.cpp",
           "sha": "7064068724a2cc3824a613512c139a9ee9719755",
           "lastSyncedAt": "2026-12-16T21:29:38.659Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3513",
+      "title": "Number of Unique XOR Triplets I",
+      "slug": "number-of-unique-xor-triplets-i",
+      "problemName": "3513-number-of-unique-xor-triplets-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-unique-xor-triplets-i/",
+      "folderPath": "3513-number-of-unique-xor-triplets-i/",
+      "readmePath": "3513-number-of-unique-xor-triplets-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3513-number-of-unique-xor-triplets-i.cpp",
+          "path": "3513-number-of-unique-xor-triplets-i/3513-number-of-unique-xor-triplets-i.cpp",
+          "sha": "172e47c52c807c09f6afdd5218c1274dc74afa57",
+          "lastSyncedAt": "2026-12-16T21:39:53.537Z"
         }
       ]
     },
