@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-16T21:44:43.767Z",
+  "updatedAt": "2026-12-16T21:45:40.465Z",
   "problems": [
     {
       "frontendId": "94",
@@ -704,6 +704,26 @@
           "path": "2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.cpp",
           "sha": "d7ae57dc01bd415de1de5768865fd10ff4f73715",
           "lastSyncedAt": "2026-12-16T21:17:19.028Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3997",
+      "title": "Count Dominant Nodes in a Binary Tree",
+      "slug": "count-dominant-nodes-in-a-binary-tree",
+      "problemName": "3997-count-dominant-nodes-in-a-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/",
+      "folderPath": "3997-count-dominant-nodes-in-a-binary-tree/",
+      "readmePath": "3997-count-dominant-nodes-in-a-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3997-count-dominant-nodes-in-a-binary-tree.cpp",
+          "path": "3997-count-dominant-nodes-in-a-binary-tree/3997-count-dominant-nodes-in-a-binary-tree.cpp",
+          "sha": "ad49a5e4a8f7215edf2085dc2b81ddc3219151fa",
+          "lastSyncedAt": "2026-12-16T21:45:40.465Z"
         }
       ]
     }
