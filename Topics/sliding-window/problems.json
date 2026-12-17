@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T21:40:44.551Z",
+  "updatedAt": "2026-12-16T21:40:58.913Z",
   "problems": [
     {
       "frontendId": "992",
@@ -24,6 +24,26 @@
           "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
           "sha": "ead097dcad3bbd1634693e0f573168a777a2e66a",
           "lastSyncedAt": "2026-12-16T21:40:09.315Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "1248-count-number-of-nice-subarrays/",
+      "readmePath": "1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1248-count-number-of-nice-subarrays.cpp",
+          "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.cpp",
+          "sha": "6c56916b14f304781b6b3d527ab7c8ef7b2578a6",
+          "lastSyncedAt": "2026-12-16T21:40:58.913Z"
         }
       ]
     },
