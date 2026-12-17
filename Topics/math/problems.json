@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:19:45.829Z",
+  "updatedAt": "2026-12-16T21:20:17.577Z",
   "problems": [
     {
       "frontendId": "462",
@@ -104,6 +104,26 @@
           "path": "1872-stone-game-viii/1872-stone-game-viii.cpp",
           "sha": "417106230298e0b89b220689dc536c8618639a95",
           "lastSyncedAt": "2026-12-16T21:19:45.829Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1927",
+      "title": "Sum Game",
+      "slug": "sum-game",
+      "problemName": "1927-sum-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-game/",
+      "folderPath": "1927-sum-game/",
+      "readmePath": "1927-sum-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1927-sum-game.cpp",
+          "path": "1927-sum-game/1927-sum-game.cpp",
+          "sha": "ab74390c392b08787bdb4ef3d7d46e5c893fc51f",
+          "lastSyncedAt": "2026-12-16T21:20:17.577Z"
         }
       ]
     },
