@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:37:00.580Z",
+  "updatedAt": "2026-12-16T21:37:19.849Z",
   "problems": [
     {
       "frontendId": "20",
@@ -604,6 +604,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "97a31cb512a12b548a6da7c1fe72b19c233e0126",
           "lastSyncedAt": "2026-12-16T21:14:32.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3517",
+      "title": "Smallest Palindromic Rearrangement I",
+      "slug": "smallest-palindromic-rearrangement-i",
+      "problemName": "3517-smallest-palindromic-rearrangement-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-i/",
+      "folderPath": "3517-smallest-palindromic-rearrangement-i/",
+      "readmePath": "3517-smallest-palindromic-rearrangement-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3517-smallest-palindromic-rearrangement-i.cpp",
+          "path": "3517-smallest-palindromic-rearrangement-i/3517-smallest-palindromic-rearrangement-i.cpp",
+          "sha": "3ac0c7972d310b14bdf9e3d2fd2645f3a3159ab5",
+          "lastSyncedAt": "2026-12-16T21:37:19.849Z"
         }
       ]
     },
