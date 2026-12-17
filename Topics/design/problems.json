@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-16T21:25:07.589Z",
+  "updatedAt": "2026-12-16T21:34:09.769Z",
   "problems": [
     {
       "frontendId": "173",
@@ -24,6 +24,26 @@
           "path": "0173-binary-search-tree-iterator/0173-binary-search-tree-iterator.cpp",
           "sha": "6cb6cd7fedd926a40b58e02e7bce383f4e459a5b",
           "lastSyncedAt": "2026-12-16T21:25:07.589Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "297",
+      "title": "Serialize and Deserialize Binary Tree",
+      "slug": "serialize-and-deserialize-binary-tree",
+      "problemName": "0297-serialize-and-deserialize-binary-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+      "folderPath": "0297-serialize-and-deserialize-binary-tree/",
+      "readmePath": "0297-serialize-and-deserialize-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0297-serialize-and-deserialize-binary-tree.cpp",
+          "path": "0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp",
+          "sha": "8e39eaa6470b27b277a310a14f9a3d2c09ca5d44",
+          "lastSyncedAt": "2026-12-16T21:34:09.769Z"
         }
       ]
     }
