@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:23:37.144Z",
+  "updatedAt": "2026-12-16T21:23:50.900Z",
   "problems": [
     {
       "frontendId": "26",
@@ -164,6 +164,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "9c456dbdb6913a85851bd365809db610cd9f3a8e",
           "lastSyncedAt": "2026-12-16T21:11:23.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1110",
+      "title": "Delete Nodes And Return Forest",
+      "slug": "delete-nodes-and-return-forest",
+      "problemName": "1110-delete-nodes-and-return-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-nodes-and-return-forest/",
+      "folderPath": "1110-delete-nodes-and-return-forest/",
+      "readmePath": "1110-delete-nodes-and-return-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1110-delete-nodes-and-return-forest.cpp",
+          "path": "1110-delete-nodes-and-return-forest/1110-delete-nodes-and-return-forest.cpp",
+          "sha": "963370eb4cb8499388d8278e22f35ec5d7912547",
+          "lastSyncedAt": "2026-12-16T21:23:50.900Z"
         }
       ]
     },
