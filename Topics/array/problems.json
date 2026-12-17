@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:47:40.995Z",
+  "updatedAt": "2026-12-16T21:48:09.632Z",
   "problems": [
     {
       "frontendId": "26",
@@ -84,6 +84,26 @@
           "path": "0037-sudoku-solver/0037-sudoku-solver.cpp",
           "sha": "6d08f86751f59fda38326c2a9bdd5016ca12f0ea",
           "lastSyncedAt": "2026-12-16T21:47:40.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0051-n-queens.cpp",
+          "path": "0051-n-queens/0051-n-queens.cpp",
+          "sha": "2542a75a7711cdbd542b927eec05798ee65e58ae",
+          "lastSyncedAt": "2026-12-16T21:48:09.632Z"
         }
       ]
     },
