@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:31:52.455Z",
+  "updatedAt": "2026-12-16T21:32:39.143Z",
   "problems": [
     {
       "frontendId": "26",
@@ -264,6 +264,26 @@
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.cpp",
           "sha": "137b362012c07316e15b940601a802247fbe6e60",
           "lastSyncedAt": "2026-12-16T21:21:24.008Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1406-stone-game-iii.cpp",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.cpp",
+          "sha": "735d5bff0a968b1edb271551ae158826d4ddfbca",
+          "lastSyncedAt": "2026-12-16T21:32:39.143Z"
         }
       ]
     },
