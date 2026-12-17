@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:43:51.461Z",
+  "updatedAt": "2026-12-17T12:44:09.332Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1223,7 +1223,7 @@
           "filename": "2333-minimum-sum-of-squared-difference.cpp",
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
           "sha": "206a9a298928d76cac4c2d6af32662556e40c74e",
-          "lastSyncedAt": "2026-12-16T21:07:37.522Z"
+          "lastSyncedAt": "2026-12-17T12:44:09.332Z"
         }
       ]
     },
