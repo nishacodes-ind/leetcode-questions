@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:45:01.918Z",
+  "updatedAt": "2026-12-16T21:45:55.518Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1124,6 +1124,26 @@
           "path": "3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.cpp",
           "sha": "72e1bc48662e466a700ef62de9225fb618a98c3a",
           "lastSyncedAt": "2026-12-16T21:18:16.477Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3996",
+      "title": "Even Number of Knight Moves",
+      "slug": "even-number-of-knight-moves",
+      "problemName": "3996-even-number-of-knight-moves",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/even-number-of-knight-moves/",
+      "folderPath": "3996-even-number-of-knight-moves/",
+      "readmePath": "3996-even-number-of-knight-moves/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3996-even-number-of-knight-moves.cpp",
+          "path": "3996-even-number-of-knight-moves/3996-even-number-of-knight-moves.cpp",
+          "sha": "2d02b89e7481530f7bcf7c4cb2659c652e132ee4",
+          "lastSyncedAt": "2026-12-16T21:45:55.518Z"
         }
       ]
     },
