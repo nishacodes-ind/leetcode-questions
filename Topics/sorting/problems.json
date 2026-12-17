@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T21:53:57.100Z",
+  "updatedAt": "2026-12-16T21:57:18.708Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0015-3sum.cpp",
+          "path": "0015-3sum/0015-3sum.cpp",
+          "sha": "5f08b473d7eecc1bb0e9dc4c9ed25cc01325560b",
+          "lastSyncedAt": "2026-12-16T21:57:18.708Z"
+        }
+      ]
+    },
     {
       "frontendId": "462",
       "title": "Minimum Moves to Equal Array Elements II",
