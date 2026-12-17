@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T21:41:55.465Z",
+  "updatedAt": "2026-12-16T21:50:45.406Z",
   "problems": [
     {
       "frontendId": "462",
@@ -44,6 +44,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
           "sha": "b61f452c27ec507c758511a12d1ef7f4e9d00f32",
           "lastSyncedAt": "2026-12-16T21:37:51.385Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0658-find-k-closest-elements.cpp",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.cpp",
+          "sha": "5d1a0ed624568e2a7d512224b1a4da035f5dc014",
+          "lastSyncedAt": "2026-12-16T21:50:45.406Z"
         }
       ]
     },
