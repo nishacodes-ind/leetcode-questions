@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-16T21:30:36.406Z",
+  "updatedAt": "2026-12-16T21:30:48.939Z",
   "problems": [
     {
       "frontendId": "98",
@@ -104,6 +104,26 @@
           "path": "0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp",
           "sha": "f25600baf3fab8d13df45e2cb9dffb148c6c2262",
           "lastSyncedAt": "2026-12-16T21:30:36.406Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "701",
+      "title": "Insert into a Binary Search Tree",
+      "slug": "insert-into-a-binary-search-tree",
+      "problemName": "0701-insert-into-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+      "folderPath": "0701-insert-into-a-binary-search-tree/",
+      "readmePath": "0701-insert-into-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0701-insert-into-a-binary-search-tree.cpp",
+          "path": "0701-insert-into-a-binary-search-tree/0701-insert-into-a-binary-search-tree.cpp",
+          "sha": "28efb432abe2c2b9c22adbde135c09a8af1355f2",
+          "lastSyncedAt": "2026-12-16T21:30:48.939Z"
         }
       ]
     },
