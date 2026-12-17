@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:14:19.556Z",
+  "updatedAt": "2026-12-16T21:14:46.745Z",
   "problems": [
     {
       "frontendId": "462",
@@ -24,6 +24,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "b8bedef92d742b73a5d2f7abfaa4ac2a32a71b06",
           "lastSyncedAt": "2026-12-16T21:07:25.445Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1401",
+      "title": "Circle and Rectangle Overlapping",
+      "slug": "circle-and-rectangle-overlapping",
+      "problemName": "1401-circle-and-rectangle-overlapping",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/circle-and-rectangle-overlapping/",
+      "folderPath": "1401-circle-and-rectangle-overlapping/",
+      "readmePath": "1401-circle-and-rectangle-overlapping/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1401-circle-and-rectangle-overlapping.cpp",
+          "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.cpp",
+          "sha": "2e79b2759a3bc082635eb1410e33c4acf163b553",
+          "lastSyncedAt": "2026-12-16T21:14:46.745Z"
         }
       ]
     },
