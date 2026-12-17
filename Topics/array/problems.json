@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:15:20.218Z",
+  "updatedAt": "2026-12-16T21:16:28.877Z",
   "problems": [
     {
       "frontendId": "26",
@@ -104,6 +104,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "b8bedef92d742b73a5d2f7abfaa4ac2a32a71b06",
           "lastSyncedAt": "2026-12-16T21:07:25.445Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "problemName": "0835-image-overlap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/image-overlap/",
+      "folderPath": "0835-image-overlap/",
+      "readmePath": "0835-image-overlap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0835-image-overlap.cpp",
+          "path": "0835-image-overlap/0835-image-overlap.cpp",
+          "sha": "f644c4f5a3a3dea1047c309755616d7ef1f6b8a7",
+          "lastSyncedAt": "2026-12-16T21:16:28.877Z"
         }
       ]
     },
