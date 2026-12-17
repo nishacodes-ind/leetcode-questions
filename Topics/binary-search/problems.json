@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T21:52:32.391Z",
+  "updatedAt": "2026-12-16T21:53:18.778Z",
   "problems": [
     {
       "frontendId": "33",
@@ -144,6 +144,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.cpp",
           "sha": "0e9562a9121ed4adfd2ffaebfcc8987b448e2a6b",
           "lastSyncedAt": "2026-12-16T21:35:55.421Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "0278-first-bad-version/",
+      "readmePath": "0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0278-first-bad-version.cpp",
+          "path": "0278-first-bad-version/0278-first-bad-version.cpp",
+          "sha": "56cd221e07d0c84189656e2b90efac2bf834610b",
+          "lastSyncedAt": "2026-12-16T21:53:18.778Z"
         }
       ]
     },
