@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:18:59.347Z",
+  "updatedAt": "2026-12-16T21:19:35.042Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -144,6 +144,26 @@
           "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.cpp",
           "sha": "96c2bb9b9ba0649f8068431706534f82500509f3",
           "lastSyncedAt": "2026-12-16T21:16:58.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "slug": "smallest-missing-multiple-of-k",
+      "problemName": "3718-smallest-missing-multiple-of-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-multiple-of-k/",
+      "folderPath": "3718-smallest-missing-multiple-of-k/",
+      "readmePath": "3718-smallest-missing-multiple-of-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3718-smallest-missing-multiple-of-k.cpp",
+          "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.cpp",
+          "sha": "5b593f2c56c1ff630e2007ea1b46a64e6abb2f94",
+          "lastSyncedAt": "2026-12-16T21:19:35.042Z"
         }
       ]
     },
