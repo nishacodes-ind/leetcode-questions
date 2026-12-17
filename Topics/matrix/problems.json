@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T21:11:59.149Z",
+  "updatedAt": "2026-12-16T21:16:28.877Z",
   "problems": [
+    {
+      "frontendId": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "problemName": "0835-image-overlap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/image-overlap/",
+      "folderPath": "0835-image-overlap/",
+      "readmePath": "0835-image-overlap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0835-image-overlap.cpp",
+          "path": "0835-image-overlap/0835-image-overlap.cpp",
+          "sha": "f644c4f5a3a3dea1047c309755616d7ef1f6b8a7",
+          "lastSyncedAt": "2026-12-16T21:16:28.877Z"
+        }
+      ]
+    },
     {
       "frontendId": "2267",
       "title": " Check if There Is a Valid Parentheses String Path",
