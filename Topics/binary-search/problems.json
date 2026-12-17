@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T21:47:05.074Z",
+  "updatedAt": "2026-12-16T21:50:45.406Z",
   "problems": [
     {
       "frontendId": "167",
@@ -64,6 +64,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.cpp",
           "sha": "0e9562a9121ed4adfd2ffaebfcc8987b448e2a6b",
           "lastSyncedAt": "2026-12-16T21:35:55.421Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0658-find-k-closest-elements.cpp",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.cpp",
+          "sha": "5d1a0ed624568e2a7d512224b1a4da035f5dc014",
+          "lastSyncedAt": "2026-12-16T21:50:45.406Z"
         }
       ]
     },
