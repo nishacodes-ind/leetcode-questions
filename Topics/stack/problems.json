@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-16T21:08:53.456Z",
+  "updatedAt": "2026-12-16T21:09:07.770Z",
   "problems": [
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0856-score-of-parentheses.cpp",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.cpp",
+          "sha": "db04186f513e1d769d2bb5456c07361104fdce1a",
+          "lastSyncedAt": "2026-12-16T21:09:07.770Z"
+        }
+      ]
+    },
     {
       "frontendId": "921",
       "title": "Minimum Add to Make Parentheses Valid",
