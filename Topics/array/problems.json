@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:49:39.110Z",
+  "updatedAt": "2026-12-16T21:49:53.396Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1324,6 +1324,26 @@
           "path": "3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.cpp",
           "sha": "72e1bc48662e466a700ef62de9225fb618a98c3a",
           "lastSyncedAt": "2026-12-16T21:18:16.477Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3987",
+      "title": "Minimum Total Cost to Process All Elements",
+      "slug": "minimum-total-cost-to-process-all-elements",
+      "problemName": "3987-minimum-total-cost-to-process-all-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-total-cost-to-process-all-elements/",
+      "folderPath": "3987-minimum-total-cost-to-process-all-elements/",
+      "readmePath": "3987-minimum-total-cost-to-process-all-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3987-minimum-total-cost-to-process-all-elements.cpp",
+          "path": "3987-minimum-total-cost-to-process-all-elements/3987-minimum-total-cost-to-process-all-elements.cpp",
+          "sha": "32449bed4998b3bc5a39235156a880833b3405b2",
+          "lastSyncedAt": "2026-12-16T21:49:53.396Z"
         }
       ]
     },
