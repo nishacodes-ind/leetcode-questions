@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-16T21:23:00.339Z",
+  "updatedAt": "2026-12-16T21:23:23.875Z",
   "problems": [
     {
       "frontendId": "113",
@@ -44,6 +44,26 @@
           "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.cpp",
           "sha": "14c52b0a5adbe41543a960e586a16ad074a25f68",
           "lastSyncedAt": "2026-12-16T21:23:00.339Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "515",
+      "title": "Find Largest Value in Each Tree Row",
+      "slug": "find-largest-value-in-each-tree-row",
+      "problemName": "0515-find-largest-value-in-each-tree-row",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/",
+      "folderPath": "0515-find-largest-value-in-each-tree-row/",
+      "readmePath": "0515-find-largest-value-in-each-tree-row/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0515-find-largest-value-in-each-tree-row.cpp",
+          "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp",
+          "sha": "89e10943ebb81f031bef3407e7acffb8fdaca773",
+          "lastSyncedAt": "2026-12-16T21:23:23.875Z"
         }
       ]
     },
