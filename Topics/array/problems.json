@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:40:58.913Z",
+  "updatedAt": "2026-12-16T21:41:21.414Z",
   "problems": [
     {
       "frontendId": "26",
@@ -224,6 +224,26 @@
           "path": "0877-stone-game/0877-stone-game.cpp",
           "sha": "8dc3e98c8284414a5054937b9c8a289d7b965202",
           "lastSyncedAt": "2026-12-16T21:33:04.068Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "0930-binary-subarrays-with-sum/",
+      "readmePath": "0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0930-binary-subarrays-with-sum.cpp",
+          "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
+          "sha": "679a889431b52153e1107791fd20b747dffb624a",
+          "lastSyncedAt": "2026-12-16T21:41:21.414Z"
         }
       ]
     },
