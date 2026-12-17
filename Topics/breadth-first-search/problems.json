@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-16T21:32:09.194Z",
+  "updatedAt": "2026-12-16T21:34:09.769Z",
   "problems": [
     {
       "frontendId": "102",
@@ -44,6 +44,26 @@
           "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.cpp",
           "sha": "14c52b0a5adbe41543a960e586a16ad074a25f68",
           "lastSyncedAt": "2026-12-16T21:23:00.339Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "297",
+      "title": "Serialize and Deserialize Binary Tree",
+      "slug": "serialize-and-deserialize-binary-tree",
+      "problemName": "0297-serialize-and-deserialize-binary-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+      "folderPath": "0297-serialize-and-deserialize-binary-tree/",
+      "readmePath": "0297-serialize-and-deserialize-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0297-serialize-and-deserialize-binary-tree.cpp",
+          "path": "0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp",
+          "sha": "8e39eaa6470b27b277a310a14f9a3d2c09ca5d44",
+          "lastSyncedAt": "2026-12-16T21:34:09.769Z"
         }
       ]
     },
