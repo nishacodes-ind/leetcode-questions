@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:54:19.162Z",
+  "updatedAt": "2026-12-16T21:54:29.259Z",
   "problems": [
     {
       "frontendId": "17",
@@ -144,6 +144,26 @@
           "path": "0078-subsets/0078-subsets.cpp",
           "sha": "5a4643f5f5ee6e4d6161b7e9cc29a617d27caf94",
           "lastSyncedAt": "2026-12-16T21:49:01.485Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "0090-subsets-ii/",
+      "readmePath": "0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0090-subsets-ii.cpp",
+          "path": "0090-subsets-ii/0090-subsets-ii.cpp",
+          "sha": "19a46aeedff1f602160c7b7eb4d2cf90e47b1dc8",
+          "lastSyncedAt": "2026-12-16T21:54:29.259Z"
         }
       ]
     },
