@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2026-12-16T21:23:00.339Z",
+  "problems": [
+    {
+      "frontendId": "116",
+      "title": "Populating Next Right Pointers in Each Node",
+      "slug": "populating-next-right-pointers-in-each-node",
+      "problemName": "0116-populating-next-right-pointers-in-each-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+      "folderPath": "0116-populating-next-right-pointers-in-each-node/",
+      "readmePath": "0116-populating-next-right-pointers-in-each-node/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0116-populating-next-right-pointers-in-each-node.cpp",
+          "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.cpp",
+          "sha": "14c52b0a5adbe41543a960e586a16ad074a25f68",
+          "lastSyncedAt": "2026-12-16T21:23:00.339Z"
+        }
+      ]
+    }
+  ]
+}
