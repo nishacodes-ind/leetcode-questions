@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:15:20.218Z",
+  "updatedAt": "2026-12-16T21:16:58.841Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -124,6 +124,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
           "lastSyncedAt": "2026-12-16T21:06:28.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "3483-unique-3-digit-even-numbers/",
+      "readmePath": "3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3483-unique-3-digit-even-numbers.cpp",
+          "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.cpp",
+          "sha": "96c2bb9b9ba0649f8068431706534f82500509f3",
+          "lastSyncedAt": "2026-12-16T21:16:58.841Z"
         }
       ]
     }
