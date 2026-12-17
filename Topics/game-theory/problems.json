@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-16T21:22:08.766Z",
+  "updatedAt": "2026-12-16T21:22:30.038Z",
   "problems": [
     {
       "frontendId": "1563",
@@ -64,6 +64,26 @@
           "path": "1927-sum-game/1927-sum-game.cpp",
           "sha": "ab74390c392b08787bdb4ef3d7d46e5c893fc51f",
           "lastSyncedAt": "2026-12-16T21:20:17.577Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "2029-stone-game-ix/",
+      "readmePath": "2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2029-stone-game-ix.cpp",
+          "path": "2029-stone-game-ix/2029-stone-game-ix.cpp",
+          "sha": "90ff7135a7ec37e5e9609076fccf82b521bec746",
+          "lastSyncedAt": "2026-12-16T21:22:30.038Z"
         }
       ]
     }
