@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T21:51:43.762Z",
+  "updatedAt": "2026-12-16T21:52:01.969Z",
   "problems": [
     {
       "frontendId": "153",
@@ -104,6 +104,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.cpp",
           "sha": "0e9562a9121ed4adfd2ffaebfcc8987b448e2a6b",
           "lastSyncedAt": "2026-12-16T21:35:55.421Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "374",
+      "title": "Guess Number Higher or Lower",
+      "slug": "guess-number-higher-or-lower",
+      "problemName": "0374-guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "folderPath": "0374-guess-number-higher-or-lower/",
+      "readmePath": "0374-guess-number-higher-or-lower/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0374-guess-number-higher-or-lower.cpp",
+          "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.cpp",
+          "sha": "443c37cd7a78ffa53e1ba39fc39335669efc652a",
+          "lastSyncedAt": "2026-12-16T21:52:01.969Z"
         }
       ]
     },
