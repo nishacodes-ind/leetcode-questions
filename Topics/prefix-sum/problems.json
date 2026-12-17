@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-16T21:40:29.864Z",
+  "updatedAt": "2026-12-16T21:40:58.913Z",
   "problems": [
     {
       "frontendId": "1140",
@@ -24,6 +24,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.cpp",
           "sha": "9d8ee2f77462c3a7f5c892ed3ecef161582dc887",
           "lastSyncedAt": "2026-12-16T21:26:55.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "1248-count-number-of-nice-subarrays/",
+      "readmePath": "1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1248-count-number-of-nice-subarrays.cpp",
+          "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.cpp",
+          "sha": "6c56916b14f304781b6b3d527ab7c8ef7b2578a6",
+          "lastSyncedAt": "2026-12-16T21:40:58.913Z"
         }
       ]
     },
