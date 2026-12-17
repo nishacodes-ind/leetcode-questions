@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:46:22.377Z",
+  "updatedAt": "2026-12-16T21:46:48.442Z",
   "problems": [
     {
       "frontendId": "26",
@@ -344,6 +344,26 @@
           "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
           "sha": "ead097dcad3bbd1634693e0f573168a777a2e66a",
           "lastSyncedAt": "2026-12-16T21:40:09.315Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "1004-max-consecutive-ones-iii/",
+      "readmePath": "1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1004-max-consecutive-ones-iii.cpp",
+          "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
+          "sha": "5a5394e44573fc63fd06f6807b68057bea7ec326",
+          "lastSyncedAt": "2026-12-16T21:46:48.442Z"
         }
       ]
     },
