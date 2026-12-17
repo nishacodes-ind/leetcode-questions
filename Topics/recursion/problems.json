@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-16T21:16:58.841Z",
+  "updatedAt": "2026-12-16T21:33:24.294Z",
   "problems": [
+    {
+      "frontendId": "486",
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "problemName": "0486-predict-the-winner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/predict-the-winner/",
+      "folderPath": "0486-predict-the-winner/",
+      "readmePath": "0486-predict-the-winner/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0486-predict-the-winner.cpp",
+          "path": "0486-predict-the-winner/0486-predict-the-winner.cpp",
+          "sha": "47a399f0dd02512a54ea701bf4787200242153a7",
+          "lastSyncedAt": "2026-12-16T21:33:24.294Z"
+        }
+      ]
+    },
     {
       "frontendId": "3483",
       "title": "Unique 3-Digit Even Numbers",
