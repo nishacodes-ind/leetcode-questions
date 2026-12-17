@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-16T21:23:50.900Z",
+  "updatedAt": "2026-12-16T21:24:07.698Z",
   "problems": [
     {
       "frontendId": "113",
@@ -64,6 +64,26 @@
           "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp",
           "sha": "89e10943ebb81f031bef3407e7acffb8fdaca773",
           "lastSyncedAt": "2026-12-16T21:23:23.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "814",
+      "title": "Binary Tree Pruning",
+      "slug": "binary-tree-pruning",
+      "problemName": "0814-binary-tree-pruning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-pruning/",
+      "folderPath": "0814-binary-tree-pruning/",
+      "readmePath": "0814-binary-tree-pruning/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0814-binary-tree-pruning.cpp",
+          "path": "0814-binary-tree-pruning/0814-binary-tree-pruning.cpp",
+          "sha": "0f9e882a13c8c60eb7c761620f6f7890fdd03504",
+          "lastSyncedAt": "2026-12-16T21:24:07.698Z"
         }
       ]
     },
