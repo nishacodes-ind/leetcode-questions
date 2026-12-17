@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:40:09.315Z",
+  "updatedAt": "2026-12-16T21:40:44.551Z",
   "problems": [
     {
       "frontendId": "105",
@@ -124,6 +124,26 @@
           "path": "1110-delete-nodes-and-return-forest/1110-delete-nodes-and-return-forest.cpp",
           "sha": "963370eb4cb8499388d8278e22f35ec5d7912547",
           "lastSyncedAt": "2026-12-16T21:23:50.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1358",
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "problemName": "1358-number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+      "folderPath": "1358-number-of-substrings-containing-all-three-characters/",
+      "readmePath": "1358-number-of-substrings-containing-all-three-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1358-number-of-substrings-containing-all-three-characters.cpp",
+          "path": "1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.cpp",
+          "sha": "5ae9900460dfb42bd494189ad6557ac7768d06eb",
+          "lastSyncedAt": "2026-12-16T21:40:44.551Z"
         }
       ]
     },
