@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:19:35.042Z",
+  "updatedAt": "2026-12-16T21:19:45.829Z",
   "problems": [
     {
       "frontendId": "26",
@@ -244,6 +244,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.cpp",
           "sha": "61cfd1df46f7e70e8e900ec3aa31328ec3bbbdc8",
           "lastSyncedAt": "2026-12-16T21:12:44.237Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1872-stone-game-viii.cpp",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.cpp",
+          "sha": "417106230298e0b89b220689dc536c8618639a95",
+          "lastSyncedAt": "2026-12-16T21:19:45.829Z"
         }
       ]
     },
