@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-16T21:43:41.702Z",
+  "updatedAt": "2026-12-16T21:44:13.279Z",
   "problems": [
     {
       "frontendId": "94",
@@ -164,6 +164,26 @@
           "path": "0106-construct-binary-tree-from-inorder-and-postorder-traversal/0106-construct-binary-tree-from-inorder-and-postorder-traversal.cpp",
           "sha": "c60ccd03a93513e78134a9baa095d2b1606a6c6d",
           "lastSyncedAt": "2026-12-16T21:35:38.118Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "0110-balanced-binary-tree/",
+      "readmePath": "0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0110-balanced-binary-tree.cpp",
+          "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.cpp",
+          "sha": "b590f3c380e8bad3dcffbfb6e9226fdd148d22d3",
+          "lastSyncedAt": "2026-12-16T21:44:13.279Z"
         }
       ]
     },
