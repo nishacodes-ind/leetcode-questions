@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T21:33:24.294Z",
+  "updatedAt": "2026-12-16T21:42:48.102Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "0115-distinct-subsequences/0115-distinct-subsequences.cpp",
           "sha": "d7cedd0521553cb79235316b503d949d70338779",
           "lastSyncedAt": "2026-12-16T21:18:05.821Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "problemName": "0124-binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "folderPath": "0124-binary-tree-maximum-path-sum/",
+      "readmePath": "0124-binary-tree-maximum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0124-binary-tree-maximum-path-sum.cpp",
+          "path": "0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.cpp",
+          "sha": "3fcd54d52bf864fb30ad8ec6d16e0d452f917510",
+          "lastSyncedAt": "2026-12-16T21:42:48.102Z"
         }
       ]
     },
