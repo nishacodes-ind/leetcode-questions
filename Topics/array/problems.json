@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:28:32.494Z",
+  "updatedAt": "2026-12-16T21:31:52.455Z",
   "problems": [
     {
       "frontendId": "26",
@@ -704,6 +704,26 @@
           "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.cpp",
           "sha": "5b593f2c56c1ff630e2007ea1b46a64e6abb2f94",
           "lastSyncedAt": "2026-12-16T21:19:35.042Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3731-find-missing-elements.cpp",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
+          "sha": "a852ccb553dd77212d37a8a5f8eadb4026ae6bb6",
+          "lastSyncedAt": "2026-12-16T21:31:52.455Z"
         }
       ]
     },
