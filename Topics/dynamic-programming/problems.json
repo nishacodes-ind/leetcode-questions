@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T21:11:59.149Z",
+  "updatedAt": "2026-12-16T21:14:19.556Z",
   "problems": [
     {
       "frontendId": "22",
@@ -84,6 +84,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.cpp",
           "sha": "88091f38e04af698f38fa6aee3a126fd150687f0",
           "lastSyncedAt": "2026-12-16T21:11:59.149Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3524",
+      "title": "Find X Value of Array I",
+      "slug": "find-x-value-of-array-i",
+      "problemName": "3524-find-x-value-of-array-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-i/",
+      "folderPath": "3524-find-x-value-of-array-i/",
+      "readmePath": "3524-find-x-value-of-array-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3524-find-x-value-of-array-i.cpp",
+          "path": "3524-find-x-value-of-array-i/3524-find-x-value-of-array-i.cpp",
+          "sha": "7f4a4e850388f5afdd1a3b28274c54ee35f5f640",
+          "lastSyncedAt": "2026-12-16T21:14:19.556Z"
         }
       ]
     }
