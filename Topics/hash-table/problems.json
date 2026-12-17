@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:21:41.196Z",
+  "updatedAt": "2026-12-16T21:23:50.900Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -24,6 +24,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.cpp",
           "sha": "0a153d36782930c6751ed39d9f0dbb62f11b3e89",
           "lastSyncedAt": "2026-12-16T21:13:07.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1110",
+      "title": "Delete Nodes And Return Forest",
+      "slug": "delete-nodes-and-return-forest",
+      "problemName": "1110-delete-nodes-and-return-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-nodes-and-return-forest/",
+      "folderPath": "1110-delete-nodes-and-return-forest/",
+      "readmePath": "1110-delete-nodes-and-return-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1110-delete-nodes-and-return-forest.cpp",
+          "path": "1110-delete-nodes-and-return-forest/1110-delete-nodes-and-return-forest.cpp",
+          "sha": "963370eb4cb8499388d8278e22f35ec5d7912547",
+          "lastSyncedAt": "2026-12-16T21:23:50.900Z"
         }
       ]
     },
