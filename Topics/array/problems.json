@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:23:50.900Z",
+  "updatedAt": "2026-12-16T21:24:34.345Z",
   "problems": [
     {
       "frontendId": "26",
@@ -344,6 +344,26 @@
           "path": "2029-stone-game-ix/2029-stone-game-ix.cpp",
           "sha": "90ff7135a7ec37e5e9609076fccf82b521bec746",
           "lastSyncedAt": "2026-12-16T21:22:30.038Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2213",
+      "title": "Longest Substring of One Repeating Character",
+      "slug": "longest-substring-of-one-repeating-character",
+      "problemName": "2213-longest-substring-of-one-repeating-character",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-of-one-repeating-character/",
+      "folderPath": "2213-longest-substring-of-one-repeating-character/",
+      "readmePath": "2213-longest-substring-of-one-repeating-character/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2213-longest-substring-of-one-repeating-character.cpp",
+          "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.cpp",
+          "sha": "fec8761dcc0876b359e276e0d67a9f5d58c884de",
+          "lastSyncedAt": "2026-12-16T21:24:34.345Z"
         }
       ]
     },
