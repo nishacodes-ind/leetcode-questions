@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:41:40.321Z",
+  "updatedAt": "2026-12-16T21:41:55.465Z",
   "problems": [
     {
       "frontendId": "105",
@@ -104,6 +104,26 @@
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
           "sha": "679a889431b52153e1107791fd20b747dffb624a",
           "lastSyncedAt": "2026-12-16T21:41:21.414Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "987",
+      "title": "Vertical Order Traversal of a Binary Tree",
+      "slug": "vertical-order-traversal-of-a-binary-tree",
+      "problemName": "0987-vertical-order-traversal-of-a-binary-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+      "folderPath": "0987-vertical-order-traversal-of-a-binary-tree/",
+      "readmePath": "0987-vertical-order-traversal-of-a-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0987-vertical-order-traversal-of-a-binary-tree.cpp",
+          "path": "0987-vertical-order-traversal-of-a-binary-tree/0987-vertical-order-traversal-of-a-binary-tree.cpp",
+          "sha": "e721d91e951c9b59c960c74a420ad93a8a5965d8",
+          "lastSyncedAt": "2026-12-16T21:41:55.465Z"
         }
       ]
     },
