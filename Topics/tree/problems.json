@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-16T21:23:23.875Z",
+  "updatedAt": "2026-12-16T21:23:50.900Z",
   "problems": [
     {
       "frontendId": "113",
@@ -64,6 +64,26 @@
           "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp",
           "sha": "89e10943ebb81f031bef3407e7acffb8fdaca773",
           "lastSyncedAt": "2026-12-16T21:23:23.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1110",
+      "title": "Delete Nodes And Return Forest",
+      "slug": "delete-nodes-and-return-forest",
+      "problemName": "1110-delete-nodes-and-return-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-nodes-and-return-forest/",
+      "folderPath": "1110-delete-nodes-and-return-forest/",
+      "readmePath": "1110-delete-nodes-and-return-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1110-delete-nodes-and-return-forest.cpp",
+          "path": "1110-delete-nodes-and-return-forest/1110-delete-nodes-and-return-forest.cpp",
+          "sha": "963370eb4cb8499388d8278e22f35ec5d7912547",
+          "lastSyncedAt": "2026-12-16T21:23:50.900Z"
         }
       ]
     },
