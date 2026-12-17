@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:25:48.822Z",
+  "updatedAt": "2026-12-16T21:31:52.455Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -304,6 +304,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.cpp",
           "sha": "b00c4562b47e3a7e456bee6d98735f86f20c459f",
           "lastSyncedAt": "2026-12-16T21:18:59.347Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3731-find-missing-elements.cpp",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
+          "sha": "a852ccb553dd77212d37a8a5f8eadb4026ae6bb6",
+          "lastSyncedAt": "2026-12-16T21:31:52.455Z"
         }
       ]
     }
