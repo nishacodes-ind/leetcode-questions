@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:15:00.199Z",
+  "updatedAt": "2026-12-16T21:15:58.823Z",
   "problems": [
     {
       "frontendId": "20",
@@ -344,6 +344,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.cpp",
           "sha": "61cfd1df46f7e70e8e900ec3aa31328ec3bbbdc8",
           "lastSyncedAt": "2026-12-16T21:12:44.237Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2472",
+      "title": "Maximum Number of Non-overlapping Palindrome Substrings",
+      "slug": "maximum-number-of-non-overlapping-palindrome-substrings",
+      "problemName": "2472-maximum-number-of-non-overlapping-palindrome-substrings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/",
+      "folderPath": "2472-maximum-number-of-non-overlapping-palindrome-substrings/",
+      "readmePath": "2472-maximum-number-of-non-overlapping-palindrome-substrings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2472-maximum-number-of-non-overlapping-palindrome-substrings.cpp",
+          "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.cpp",
+          "sha": "eaa55a77fcf256e3b2a50b1e16bf3f4af2174cc1",
+          "lastSyncedAt": "2026-12-16T21:15:58.823Z"
         }
       ]
     },
