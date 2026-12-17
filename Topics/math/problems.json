@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:20:43.265Z",
+  "updatedAt": "2026-12-16T21:22:08.766Z",
   "problems": [
     {
       "frontendId": "462",
@@ -64,6 +64,26 @@
           "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.cpp",
           "sha": "2e79b2759a3bc082635eb1410e33c4acf163b553",
           "lastSyncedAt": "2026-12-16T21:14:46.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1563",
+      "title": "Stone Game V",
+      "slug": "stone-game-v",
+      "problemName": "1563-stone-game-v",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-v/",
+      "folderPath": "1563-stone-game-v/",
+      "readmePath": "1563-stone-game-v/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1563-stone-game-v.cpp",
+          "path": "1563-stone-game-v/1563-stone-game-v.cpp",
+          "sha": "c21f5d1234430f411db392ed3cd3f57fbc92bc18",
+          "lastSyncedAt": "2026-12-16T21:22:08.766Z"
         }
       ]
     },
