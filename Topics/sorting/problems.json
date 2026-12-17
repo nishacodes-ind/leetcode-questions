@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T21:50:45.406Z",
+  "updatedAt": "2026-12-16T21:53:57.100Z",
   "problems": [
     {
       "frontendId": "462",
@@ -124,6 +124,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.cpp",
           "sha": "0a153d36782930c6751ed39d9f0dbb62f11b3e89",
           "lastSyncedAt": "2026-12-16T21:13:07.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1288",
+      "title": "Remove Covered Intervals",
+      "slug": "remove-covered-intervals",
+      "problemName": "1288-remove-covered-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-covered-intervals/",
+      "folderPath": "1288-remove-covered-intervals/",
+      "readmePath": "1288-remove-covered-intervals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1288-remove-covered-intervals.cpp",
+          "path": "1288-remove-covered-intervals/1288-remove-covered-intervals.cpp",
+          "sha": "286f328d82e5495197be00984e95bcff2eca7eee",
+          "lastSyncedAt": "2026-12-16T21:53:57.100Z"
         }
       ]
     },
