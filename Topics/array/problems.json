@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:10:21.095Z",
+  "updatedAt": "2026-12-16T21:10:42.218Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "b8bedef92d742b73a5d2f7abfaa4ac2a32a71b06",
           "lastSyncedAt": "2026-12-16T21:07:25.445Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "962",
+      "title": "Maximum Width Ramp",
+      "slug": "maximum-width-ramp",
+      "problemName": "0962-maximum-width-ramp",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-width-ramp/",
+      "folderPath": "0962-maximum-width-ramp/",
+      "readmePath": "0962-maximum-width-ramp/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0962-maximum-width-ramp.cpp",
+          "path": "0962-maximum-width-ramp/0962-maximum-width-ramp.cpp",
+          "sha": "52f98afef1f992943adc270450c752c49a9bba09",
+          "lastSyncedAt": "2026-12-16T21:10:42.218Z"
         }
       ]
     },
