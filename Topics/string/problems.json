@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:15:58.823Z",
+  "updatedAt": "2026-12-16T21:17:54.487Z",
   "problems": [
     {
       "frontendId": "20",
@@ -184,6 +184,26 @@
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.cpp",
           "sha": "7701d334274a4e23fa4775832bcf1f0e0af029fa",
           "lastSyncedAt": "2026-12-16T21:08:53.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "940",
+      "title": "Distinct Subsequences II",
+      "slug": "distinct-subsequences-ii",
+      "problemName": "0940-distinct-subsequences-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences-ii/",
+      "folderPath": "0940-distinct-subsequences-ii/",
+      "readmePath": "0940-distinct-subsequences-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0940-distinct-subsequences-ii.cpp",
+          "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.cpp",
+          "sha": "70d5ff8e095ae8aecb9b84349915ec351de258b4",
+          "lastSyncedAt": "2026-12-16T21:17:54.487Z"
         }
       ]
     },
