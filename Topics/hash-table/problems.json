@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:06:28.693Z",
+  "updatedAt": "2026-12-16T21:12:44.237Z",
   "problems": [
+    {
+      "frontendId": "1807",
+      "title": "Evaluate the Bracket Pairs of a String",
+      "slug": "evaluate-the-bracket-pairs-of-a-string",
+      "problemName": "1807-evaluate-the-bracket-pairs-of-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/",
+      "folderPath": "1807-evaluate-the-bracket-pairs-of-a-string/",
+      "readmePath": "1807-evaluate-the-bracket-pairs-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1807-evaluate-the-bracket-pairs-of-a-string.cpp",
+          "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.cpp",
+          "sha": "61cfd1df46f7e70e8e900ec3aa31328ec3bbbdc8",
+          "lastSyncedAt": "2026-12-16T21:12:44.237Z"
+        }
+      ]
+    },
     {
       "frontendId": "2747",
       "title": "Count Zero Request Servers",
