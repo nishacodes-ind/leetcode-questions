@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:18:38.981Z",
+  "updatedAt": "2026-12-16T21:18:49.501Z",
   "problems": [
     {
       "frontendId": "26",
@@ -444,6 +444,26 @@
           "path": "3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.cpp",
           "sha": "ff51453a170391b0977b534e5d21a1072037f902",
           "lastSyncedAt": "2026-12-16T21:18:38.981Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3876",
+      "title": "Construct Uniform Parity Array II",
+      "slug": "construct-uniform-parity-array-ii",
+      "problemName": "3876-construct-uniform-parity-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-ii/",
+      "folderPath": "3876-construct-uniform-parity-array-ii/",
+      "readmePath": "3876-construct-uniform-parity-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3876-construct-uniform-parity-array-ii.cpp",
+          "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.cpp",
+          "sha": "4904bad681b50911677e82326390af9513e0bc60",
+          "lastSyncedAt": "2026-12-16T21:18:49.501Z"
         }
       ]
     },
