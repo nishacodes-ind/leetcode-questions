@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:18:49.501Z",
+  "updatedAt": "2026-12-16T21:19:35.042Z",
   "problems": [
     {
       "frontendId": "26",
@@ -404,6 +404,26 @@
           "path": "3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.cpp",
           "sha": "507b5f94d8ea652fb5df9a9bcef4845f6dc69794",
           "lastSyncedAt": "2026-12-16T21:13:29.937Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "slug": "smallest-missing-multiple-of-k",
+      "problemName": "3718-smallest-missing-multiple-of-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-multiple-of-k/",
+      "folderPath": "3718-smallest-missing-multiple-of-k/",
+      "readmePath": "3718-smallest-missing-multiple-of-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3718-smallest-missing-multiple-of-k.cpp",
+          "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.cpp",
+          "sha": "5b593f2c56c1ff630e2007ea1b46a64e6abb2f94",
+          "lastSyncedAt": "2026-12-16T21:19:35.042Z"
         }
       ]
     },
