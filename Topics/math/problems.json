@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:53:49.556Z",
+  "updatedAt": "2026-12-16T21:55:07.015Z",
   "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0050-powx-n.cpp",
+          "path": "0050-powx-n/0050-powx-n.cpp",
+          "sha": "76193bf927630f976e2d952040c6fc6061262d45",
+          "lastSyncedAt": "2026-12-16T21:55:07.015Z"
+        }
+      ]
+    },
     {
       "frontendId": "462",
       "title": "Minimum Moves to Equal Array Elements II",
