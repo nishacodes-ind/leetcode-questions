@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:57:18.708Z",
+  "updatedAt": "2026-12-16T22:03:32.208Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1224,6 +1224,26 @@
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.cpp",
           "sha": "7eb1fdfacb75138b74423a3d95ad395ce0e0661a",
           "lastSyncedAt": "2026-12-16T21:24:53.858Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2965",
+      "title": "Find Missing and Repeated Values",
+      "slug": "find-missing-and-repeated-values",
+      "problemName": "2965-find-missing-and-repeated-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+      "folderPath": "2965-find-missing-and-repeated-values/",
+      "readmePath": "2965-find-missing-and-repeated-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2965-find-missing-and-repeated-values.cpp",
+          "path": "2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
+          "sha": "d653275df2b82a49163b0101ba0476ef208219fd",
+          "lastSyncedAt": "2026-12-16T22:03:32.208Z"
         }
       ]
     },
