@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T21:20:17.577Z",
+  "updatedAt": "2026-12-16T21:21:24.008Z",
   "problems": [
     {
       "frontendId": "678",
@@ -44,6 +44,26 @@
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.cpp",
           "sha": "7701d334274a4e23fa4775832bcf1f0e0af029fa",
           "lastSyncedAt": "2026-12-16T21:08:53.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "problemName": "1386-cinema-seat-allocation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cinema-seat-allocation/",
+      "folderPath": "1386-cinema-seat-allocation/",
+      "readmePath": "1386-cinema-seat-allocation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1386-cinema-seat-allocation.cpp",
+          "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.cpp",
+          "sha": "137b362012c07316e15b940601a802247fbe6e60",
+          "lastSyncedAt": "2026-12-16T21:21:24.008Z"
         }
       ]
     },
