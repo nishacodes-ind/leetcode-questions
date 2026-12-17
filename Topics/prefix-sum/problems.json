@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-16T21:18:28.389Z",
+  "updatedAt": "2026-12-16T21:19:45.829Z",
   "problems": [
     {
       "frontendId": "1621",
@@ -44,6 +44,26 @@
           "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "sha": "c54bc177105499e2e4a9a598297c323a685a8b1b",
           "lastSyncedAt": "2026-12-16T21:13:42.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1872-stone-game-viii.cpp",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.cpp",
+          "sha": "417106230298e0b89b220689dc536c8618639a95",
+          "lastSyncedAt": "2026-12-16T21:19:45.829Z"
         }
       ]
     },
