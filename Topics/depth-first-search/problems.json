@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-16T21:17:19.028Z",
+  "updatedAt": "2026-12-16T21:21:50.488Z",
   "problems": [
+    {
+      "frontendId": "113",
+      "title": "Path Sum II",
+      "slug": "path-sum-ii",
+      "problemName": "0113-path-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum-ii/",
+      "folderPath": "0113-path-sum-ii/",
+      "readmePath": "0113-path-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0113-path-sum-ii.cpp",
+          "path": "0113-path-sum-ii/0113-path-sum-ii.cpp",
+          "sha": "530a6417861f713618c1035ea23d560f2eee86b9",
+          "lastSyncedAt": "2026-12-16T21:21:50.488Z"
+        }
+      ]
+    },
     {
       "frontendId": "2265",
       "title": "Count Nodes Equal to Average of Subtree",
