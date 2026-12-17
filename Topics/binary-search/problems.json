@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T21:16:40.485Z",
+  "updatedAt": "2026-12-16T21:20:43.265Z",
   "problems": [
     {
       "frontendId": "167",
@@ -104,6 +104,26 @@
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
           "sha": "206a9a298928d76cac4c2d6af32662556e40c74e",
           "lastSyncedAt": "2026-12-16T21:07:37.522Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "slug": "kth-smallest-amount-with-single-denomination-combination",
+      "problemName": "3116-kth-smallest-amount-with-single-denomination-combination",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+      "folderPath": "3116-kth-smallest-amount-with-single-denomination-combination/",
+      "readmePath": "3116-kth-smallest-amount-with-single-denomination-combination/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3116-kth-smallest-amount-with-single-denomination-combination.cpp",
+          "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.cpp",
+          "sha": "732a8a608073342fd1567035e5c79f5498eef411",
+          "lastSyncedAt": "2026-12-16T21:20:43.265Z"
         }
       ]
     },
