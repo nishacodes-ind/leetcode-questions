@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:10:05.359Z",
+  "updatedAt": "2026-12-16T21:13:07.129Z",
   "problems": [
     {
       "frontendId": "22",
@@ -44,6 +44,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.cpp",
           "sha": "cfb4d51dd33b224fc049d1cbdbd92d328a23ab43",
           "lastSyncedAt": "2026-12-16T21:08:36.362Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "1096-brace-expansion-ii/",
+      "readmePath": "1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1096-brace-expansion-ii.cpp",
+          "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.cpp",
+          "sha": "0a153d36782930c6751ed39d9f0dbb62f11b3e89",
+          "lastSyncedAt": "2026-12-16T21:13:07.129Z"
         }
       ]
     }
