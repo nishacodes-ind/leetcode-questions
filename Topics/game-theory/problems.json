@@ -5,8 +5,28 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-16T21:20:17.577Z",
+  "updatedAt": "2026-12-16T21:22:08.766Z",
   "problems": [
+    {
+      "frontendId": "1563",
+      "title": "Stone Game V",
+      "slug": "stone-game-v",
+      "problemName": "1563-stone-game-v",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-v/",
+      "folderPath": "1563-stone-game-v/",
+      "readmePath": "1563-stone-game-v/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1563-stone-game-v.cpp",
+          "path": "1563-stone-game-v/1563-stone-game-v.cpp",
+          "sha": "c21f5d1234430f411db392ed3cd3f57fbc92bc18",
+          "lastSyncedAt": "2026-12-16T21:22:08.766Z"
+        }
+      ]
+    },
     {
       "frontendId": "1872",
       "title": "Stone Game VIII",
