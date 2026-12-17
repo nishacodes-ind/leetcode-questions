@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-16T21:26:55.495Z",
+  "updatedAt": "2026-12-16T21:40:29.864Z",
   "problems": [
     {
       "frontendId": "1140",
@@ -24,6 +24,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.cpp",
           "sha": "9d8ee2f77462c3a7f5c892ed3ecef161582dc887",
           "lastSyncedAt": "2026-12-16T21:26:55.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1423",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "problemName": "1423-maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+      "folderPath": "1423-maximum-points-you-can-obtain-from-cards/",
+      "readmePath": "1423-maximum-points-you-can-obtain-from-cards/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1423-maximum-points-you-can-obtain-from-cards.cpp",
+          "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.cpp",
+          "sha": "5bd8d2e87fc68555c0cfd8df3696f1d3736298e2",
+          "lastSyncedAt": "2026-12-16T21:40:29.864Z"
         }
       ]
     },
