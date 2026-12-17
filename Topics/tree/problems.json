@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-16T21:30:48.939Z",
+  "updatedAt": "2026-12-16T21:31:00.290Z",
   "problems": [
     {
       "frontendId": "98",
@@ -184,6 +184,26 @@
           "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp",
           "sha": "89e10943ebb81f031bef3407e7acffb8fdaca773",
           "lastSyncedAt": "2026-12-16T21:23:23.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "700",
+      "title": "Search in a Binary Search Tree",
+      "slug": "search-in-a-binary-search-tree",
+      "problemName": "0700-search-in-a-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+      "folderPath": "0700-search-in-a-binary-search-tree/",
+      "readmePath": "0700-search-in-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0700-search-in-a-binary-search-tree.cpp",
+          "path": "0700-search-in-a-binary-search-tree/0700-search-in-a-binary-search-tree.cpp",
+          "sha": "6e4970d416eabb0d203cfb8f37436b0f480b0bd9",
+          "lastSyncedAt": "2026-12-16T21:31:00.290Z"
         }
       ]
     },
