@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-16T21:30:22.611Z",
+  "updatedAt": "2026-12-16T21:30:36.406Z",
   "problems": [
     {
       "frontendId": "98",
@@ -84,6 +84,26 @@
           "path": "0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp",
           "sha": "e7ad4edd15fece2db7e96a512b0e2b479aa29059",
           "lastSyncedAt": "2026-12-16T21:29:07.916Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "450",
+      "title": "Delete Node in a BST",
+      "slug": "delete-node-in-a-bst",
+      "problemName": "0450-delete-node-in-a-bst",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/",
+      "folderPath": "0450-delete-node-in-a-bst/",
+      "readmePath": "0450-delete-node-in-a-bst/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0450-delete-node-in-a-bst.cpp",
+          "path": "0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp",
+          "sha": "f25600baf3fab8d13df45e2cb9dffb148c6c2262",
+          "lastSyncedAt": "2026-12-16T21:30:36.406Z"
         }
       ]
     },
