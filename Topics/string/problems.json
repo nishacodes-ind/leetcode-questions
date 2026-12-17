@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:43:26.000Z",
+  "updatedAt": "2026-12-16T21:44:01.163Z",
   "problems": [
     {
       "frontendId": "3",
@@ -664,6 +664,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "97a31cb512a12b548a6da7c1fe72b19c233e0126",
           "lastSyncedAt": "2026-12-16T21:14:32.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3499",
+      "title": "Maximize Active Section with Trade I",
+      "slug": "maximize-active-section-with-trade-i",
+      "problemName": "3499-maximize-active-section-with-trade-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-active-section-with-trade-i/",
+      "folderPath": "3499-maximize-active-section-with-trade-i/",
+      "readmePath": "3499-maximize-active-section-with-trade-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3499-maximize-active-section-with-trade-i.cpp",
+          "path": "3499-maximize-active-section-with-trade-i/3499-maximize-active-section-with-trade-i.cpp",
+          "sha": "6a346aaaefecddb4dd55699687e7800860305fb2",
+          "lastSyncedAt": "2026-12-16T21:44:01.163Z"
         }
       ]
     },
