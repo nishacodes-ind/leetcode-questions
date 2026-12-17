@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T22:04:44.917Z",
+  "updatedAt": "2026-12-16T22:05:31.701Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1024,6 +1024,26 @@
           "path": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.cpp",
           "sha": "ee54a43bcca37e61462073ade14e3b7124b913a9",
           "lastSyncedAt": "2026-12-16T21:15:20.218Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1498",
+      "title": "Number of Subsequences That Satisfy the Given Sum Condition",
+      "slug": "number-of-subsequences-that-satisfy-the-given-sum-condition",
+      "problemName": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/",
+      "folderPath": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition/",
+      "readmePath": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
+          "path": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition/1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
+          "sha": "ee89f2bd752da3030f0cf0593956ea45b1ae983b",
+          "lastSyncedAt": "2026-12-16T22:05:31.701Z"
         }
       ]
     },
