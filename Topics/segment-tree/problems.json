@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "segment-tree",
+    "name": "Segment Tree",
+    "tagId": "29"
+  },
+  "updatedAt": "2026-12-16T21:14:04.211Z",
+  "problems": [
+    {
+      "frontendId": "3525",
+      "title": "Find X Value of Array II",
+      "slug": "find-x-value-of-array-ii",
+      "problemName": "3525-find-x-value-of-array-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-ii/",
+      "folderPath": "3525-find-x-value-of-array-ii/",
+      "readmePath": "3525-find-x-value-of-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3525-find-x-value-of-array-ii.cpp",
+          "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.cpp",
+          "sha": "2659807f316798fe7462e77ef45336df7e3a3a5a",
+          "lastSyncedAt": "2026-12-16T21:14:04.211Z"
+        }
+      ]
+    }
+  ]
+}
