@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:41:21.414Z",
+  "updatedAt": "2026-12-16T21:43:10.364Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "0027-remove-element/0027-remove-element.cpp",
           "sha": "16139d73ba853a9f2f067eb598b0551c5daaab77",
           "lastSyncedAt": "2026-12-16T21:09:39.102Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "36",
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "problemName": "0036-valid-sudoku",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-sudoku/",
+      "folderPath": "0036-valid-sudoku/",
+      "readmePath": "0036-valid-sudoku/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0036-valid-sudoku.cpp",
+          "path": "0036-valid-sudoku/0036-valid-sudoku.cpp",
+          "sha": "9b62bdc5640099bb39686b455057a2086ef02659",
+          "lastSyncedAt": "2026-12-16T21:43:10.364Z"
         }
       ]
     },
