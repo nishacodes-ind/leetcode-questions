@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:21:24.008Z",
+  "updatedAt": "2026-12-16T21:21:41.196Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -144,6 +144,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
           "lastSyncedAt": "2026-12-16T21:06:28.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3471",
+      "title": "Find the Largest Almost Missing Integer",
+      "slug": "find-the-largest-almost-missing-integer",
+      "problemName": "3471-find-the-largest-almost-missing-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-largest-almost-missing-integer/",
+      "folderPath": "3471-find-the-largest-almost-missing-integer/",
+      "readmePath": "3471-find-the-largest-almost-missing-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3471-find-the-largest-almost-missing-integer.cpp",
+          "path": "3471-find-the-largest-almost-missing-integer/3471-find-the-largest-almost-missing-integer.cpp",
+          "sha": "6cf2490bb7ba85581bd77356ba0ebeb2aa7fa2e7",
+          "lastSyncedAt": "2026-12-16T21:21:41.196Z"
         }
       ]
     },
