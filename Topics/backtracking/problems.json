@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:49:01.485Z",
+  "updatedAt": "2026-12-16T21:54:08.356Z",
   "problems": [
     {
       "frontendId": "17",
@@ -84,6 +84,26 @@
           "path": "0039-combination-sum/0039-combination-sum.cpp",
           "sha": "f311c23cd10efffb17dfae5ce756d8c3ab9942e7",
           "lastSyncedAt": "2026-12-16T21:48:36.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "40",
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "problemName": "0040-combination-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+      "folderPath": "0040-combination-sum-ii/",
+      "readmePath": "0040-combination-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0040-combination-sum-ii.cpp",
+          "path": "0040-combination-sum-ii/0040-combination-sum-ii.cpp",
+          "sha": "e929919d793d23b51e8baf7ff2ed26d17c79c6ec",
+          "lastSyncedAt": "2026-12-16T21:54:08.356Z"
         }
       ]
     },
