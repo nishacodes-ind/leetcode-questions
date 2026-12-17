@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:45:55.518Z",
+  "updatedAt": "2026-12-16T21:46:07.828Z",
   "problems": [
     {
       "frontendId": "26",
@@ -244,6 +244,26 @@
           "path": "0877-stone-game/0877-stone-game.cpp",
           "sha": "8dc3e98c8284414a5054937b9c8a289d7b965202",
           "lastSyncedAt": "2026-12-16T21:33:04.068Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0904-fruit-into-baskets.cpp",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.cpp",
+          "sha": "d5c92a75927f7d32466981cfdb1166560a38c158",
+          "lastSyncedAt": "2026-12-16T21:46:07.828Z"
         }
       ]
     },
