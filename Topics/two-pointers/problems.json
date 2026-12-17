@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T21:28:02.535Z",
+  "updatedAt": "2026-12-16T21:37:00.580Z",
   "problems": [
     {
       "frontendId": "26",
@@ -244,6 +244,26 @@
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.cpp",
           "sha": "072461a1d64890556859c91dc1e97fb7c4554839",
           "lastSyncedAt": "2026-12-16T21:28:02.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3998",
+      "title": "Transform Binary String Using Subsequence Sort",
+      "slug": "transform-binary-string-using-subsequence-sort",
+      "problemName": "3998-transform-binary-string-using-subsequence-sort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/",
+      "folderPath": "3998-transform-binary-string-using-subsequence-sort/",
+      "readmePath": "3998-transform-binary-string-using-subsequence-sort/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3998-transform-binary-string-using-subsequence-sort.cpp",
+          "path": "3998-transform-binary-string-using-subsequence-sort/3998-transform-binary-string-using-subsequence-sort.cpp",
+          "sha": "7894b7ce01bbaa9ea94e205a93f2398c942e2602",
+          "lastSyncedAt": "2026-12-16T21:37:00.580Z"
         }
       ]
     }
