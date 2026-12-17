@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T21:40:44.551Z",
+  "updatedAt": "2026-12-16T21:40:58.913Z",
   "problems": [
     {
       "frontendId": "105",
@@ -124,6 +124,26 @@
           "path": "1110-delete-nodes-and-return-forest/1110-delete-nodes-and-return-forest.cpp",
           "sha": "963370eb4cb8499388d8278e22f35ec5d7912547",
           "lastSyncedAt": "2026-12-16T21:23:50.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "1248-count-number-of-nice-subarrays/",
+      "readmePath": "1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1248-count-number-of-nice-subarrays.cpp",
+          "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.cpp",
+          "sha": "6c56916b14f304781b6b3d527ab7c8ef7b2578a6",
+          "lastSyncedAt": "2026-12-16T21:40:58.913Z"
         }
       ]
     },
