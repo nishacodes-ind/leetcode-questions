@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:54:08.356Z",
+  "updatedAt": "2026-12-16T21:54:19.162Z",
   "problems": [
     {
       "frontendId": "17",
@@ -184,6 +184,26 @@
           "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.cpp",
           "sha": "8c3be35812ae87bf2adacc5c74124a5a943d346f",
           "lastSyncedAt": "2026-12-16T21:48:21.378Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "216",
+      "title": "Combination Sum III",
+      "slug": "combination-sum-iii",
+      "problemName": "0216-combination-sum-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iii/",
+      "folderPath": "0216-combination-sum-iii/",
+      "readmePath": "0216-combination-sum-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0216-combination-sum-iii.cpp",
+          "path": "0216-combination-sum-iii/0216-combination-sum-iii.cpp",
+          "sha": "bcbb4d581f28a0613ba8d311dc42014846976d9e",
+          "lastSyncedAt": "2026-12-16T21:54:19.162Z"
         }
       ]
     },
