@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:33:04.068Z",
+  "updatedAt": "2026-12-16T21:33:24.294Z",
   "problems": [
     {
       "frontendId": "26",
@@ -104,6 +104,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "b8bedef92d742b73a5d2f7abfaa4ac2a32a71b06",
           "lastSyncedAt": "2026-12-16T21:07:25.445Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "486",
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "problemName": "0486-predict-the-winner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/predict-the-winner/",
+      "folderPath": "0486-predict-the-winner/",
+      "readmePath": "0486-predict-the-winner/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0486-predict-the-winner.cpp",
+          "path": "0486-predict-the-winner/0486-predict-the-winner.cpp",
+          "sha": "47a399f0dd02512a54ea701bf4787200242153a7",
+          "lastSyncedAt": "2026-12-16T21:33:24.294Z"
         }
       ]
     },
