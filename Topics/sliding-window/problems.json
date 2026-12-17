@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T00:41:50.323Z",
+  "updatedAt": "2026-12-17T00:44:04.220Z",
   "problems": [
     {
       "frontendId": "3",
@@ -323,7 +323,7 @@
           "filename": "2747-count-zero-request-servers.cpp",
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
-          "lastSyncedAt": "2026-12-17T00:41:50.323Z"
+          "lastSyncedAt": "2026-12-17T00:44:04.220Z"
         }
       ]
     },
