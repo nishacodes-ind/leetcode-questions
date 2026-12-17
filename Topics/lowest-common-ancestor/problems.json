@@ -5,7 +5,7 @@
     "name": "Lowest Common Ancestor",
     "tagId": "70204"
   },
-  "updatedAt": "2026-12-16T21:29:07.916Z",
+  "updatedAt": "2026-12-16T21:38:59.121Z",
   "problems": [
     {
       "frontendId": "235",
@@ -24,6 +24,26 @@
           "path": "0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp",
           "sha": "e7ad4edd15fece2db7e96a512b0e2b479aa29059",
           "lastSyncedAt": "2026-12-16T21:29:07.916Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "236",
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "problemName": "0236-lowest-common-ancestor-of-a-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+      "folderPath": "0236-lowest-common-ancestor-of-a-binary-tree/",
+      "readmePath": "0236-lowest-common-ancestor-of-a-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0236-lowest-common-ancestor-of-a-binary-tree.cpp",
+          "path": "0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp",
+          "sha": "20a4fe2374a4bf41b45ee9f47e4902124842c79b",
+          "lastSyncedAt": "2026-12-16T21:38:59.121Z"
         }
       ]
     }
