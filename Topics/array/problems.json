@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T21:39:53.537Z",
+  "updatedAt": "2026-12-16T21:40:09.315Z",
   "problems": [
     {
       "frontendId": "26",
@@ -264,6 +264,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "9c456dbdb6913a85851bd365809db610cd9f3a8e",
           "lastSyncedAt": "2026-12-16T21:11:23.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "992",
+      "title": "Subarrays with K Different Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "problemName": "0992-subarrays-with-k-different-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "folderPath": "0992-subarrays-with-k-different-integers/",
+      "readmePath": "0992-subarrays-with-k-different-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0992-subarrays-with-k-different-integers.cpp",
+          "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
+          "sha": "ead097dcad3bbd1634693e0f573168a777a2e66a",
+          "lastSyncedAt": "2026-12-16T21:40:09.315Z"
         }
       ]
     },
