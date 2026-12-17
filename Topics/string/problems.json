@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T21:48:46.442Z",
+  "updatedAt": "2026-12-16T21:50:19.753Z",
   "problems": [
     {
       "frontendId": "3",
@@ -804,6 +804,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.cpp",
           "sha": "b00c4562b47e3a7e456bee6d98735f86f20c459f",
           "lastSyncedAt": "2026-12-16T21:18:59.347Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3986",
+      "title": "Number of Elapsed Seconds Between Two Times",
+      "slug": "number-of-elapsed-seconds-between-two-times",
+      "problemName": "3986-number-of-elapsed-seconds-between-two-times",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-elapsed-seconds-between-two-times/",
+      "folderPath": "3986-number-of-elapsed-seconds-between-two-times/",
+      "readmePath": "3986-number-of-elapsed-seconds-between-two-times/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3986-number-of-elapsed-seconds-between-two-times.cpp",
+          "path": "3986-number-of-elapsed-seconds-between-two-times/3986-number-of-elapsed-seconds-between-two-times.cpp",
+          "sha": "31e9b3871953519662cc9ef28dc0f55a8d99e2d9",
+          "lastSyncedAt": "2026-12-16T21:50:19.753Z"
         }
       ]
     },
