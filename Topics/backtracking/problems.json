@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T21:13:07.129Z",
+  "updatedAt": "2026-12-16T21:21:50.488Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "decf0346d79d6204ef3949e7d2022a7c5d20ef6a",
           "lastSyncedAt": "2026-12-16T21:10:05.359Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "113",
+      "title": "Path Sum II",
+      "slug": "path-sum-ii",
+      "problemName": "0113-path-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum-ii/",
+      "folderPath": "0113-path-sum-ii/",
+      "readmePath": "0113-path-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0113-path-sum-ii.cpp",
+          "path": "0113-path-sum-ii/0113-path-sum-ii.cpp",
+          "sha": "530a6417861f713618c1035ea23d560f2eee86b9",
+          "lastSyncedAt": "2026-12-16T21:21:50.488Z"
         }
       ]
     },
