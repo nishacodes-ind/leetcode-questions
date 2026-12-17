@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T21:15:00.199Z",
+  "updatedAt": "2026-12-16T21:16:40.485Z",
   "problems": [
     {
       "frontendId": "462",
@@ -144,6 +144,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
           "lastSyncedAt": "2026-12-16T21:06:28.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3414",
+      "title": "Maximum Score of Non-overlapping Intervals",
+      "slug": "maximum-score-of-non-overlapping-intervals",
+      "problemName": "3414-maximum-score-of-non-overlapping-intervals",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/",
+      "folderPath": "3414-maximum-score-of-non-overlapping-intervals/",
+      "readmePath": "3414-maximum-score-of-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3414-maximum-score-of-non-overlapping-intervals.cpp",
+          "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.cpp",
+          "sha": "857656f125e8ca212a0a9bb3efc19f152bb087d6",
+          "lastSyncedAt": "2026-12-16T21:16:40.485Z"
         }
       ]
     }
