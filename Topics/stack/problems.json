@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-16T21:10:29.670Z",
+  "updatedAt": "2026-12-16T21:10:42.218Z",
   "problems": [
     {
       "frontendId": "20",
@@ -104,6 +104,26 @@
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.cpp",
           "sha": "7701d334274a4e23fa4775832bcf1f0e0af029fa",
           "lastSyncedAt": "2026-12-16T21:08:53.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "962",
+      "title": "Maximum Width Ramp",
+      "slug": "maximum-width-ramp",
+      "problemName": "0962-maximum-width-ramp",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-width-ramp/",
+      "folderPath": "0962-maximum-width-ramp/",
+      "readmePath": "0962-maximum-width-ramp/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0962-maximum-width-ramp.cpp",
+          "path": "0962-maximum-width-ramp/0962-maximum-width-ramp.cpp",
+          "sha": "52f98afef1f992943adc270450c752c49a9bba09",
+          "lastSyncedAt": "2026-12-16T21:10:42.218Z"
         }
       ]
     },
