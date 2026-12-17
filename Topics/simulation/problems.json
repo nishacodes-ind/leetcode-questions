@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T21:21:09.525Z",
+  "updatedAt": "2026-12-16T21:45:01.918Z",
   "problems": [
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1260-shift-2d-grid.cpp",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.cpp",
+          "sha": "143fd8704e5c02663220a6e9132058d16d28cdc1",
+          "lastSyncedAt": "2026-12-16T21:45:01.918Z"
+        }
+      ]
+    },
     {
       "frontendId": "3069",
       "title": "Distribute Elements Into Two Arrays I",
