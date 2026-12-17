@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T21:37:51.385Z",
+  "updatedAt": "2026-12-16T21:38:07.067Z",
   "problems": [
     {
       "frontendId": "462",
@@ -424,6 +424,26 @@
           "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.cpp",
           "sha": "2659807f316798fe7462e77ef45336df7e3a3a5a",
           "lastSyncedAt": "2026-12-16T21:14:04.211Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3536",
+      "title": "Maximum Product of Two Digits",
+      "slug": "maximum-product-of-two-digits",
+      "problemName": "3536-maximum-product-of-two-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-digits/",
+      "folderPath": "3536-maximum-product-of-two-digits/",
+      "readmePath": "3536-maximum-product-of-two-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3536-maximum-product-of-two-digits.cpp",
+          "path": "3536-maximum-product-of-two-digits/3536-maximum-product-of-two-digits.cpp",
+          "sha": "eaff2fa4333f669c1a3e079038ed4d539093ace8",
+          "lastSyncedAt": "2026-12-16T21:38:07.067Z"
         }
       ]
     },
