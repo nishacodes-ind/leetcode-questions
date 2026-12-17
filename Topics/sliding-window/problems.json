@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T21:43:26.000Z",
+  "updatedAt": "2026-12-16T21:46:07.828Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp",
           "sha": "f24b0aaeb8e6e3ccf9e4670be4b4d953610909ef",
           "lastSyncedAt": "2026-12-16T21:41:40.321Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0904-fruit-into-baskets.cpp",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.cpp",
+          "sha": "d5c92a75927f7d32466981cfdb1166560a38c158",
+          "lastSyncedAt": "2026-12-16T21:46:07.828Z"
         }
       ]
     },
