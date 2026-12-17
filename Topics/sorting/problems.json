@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T12:49:52.968Z",
+  "updatedAt": "2026-12-17T13:01:49.284Z",
   "problems": [
     {
       "frontendId": "15",
@@ -303,7 +303,7 @@
           "filename": "2747-count-zero-request-servers.cpp",
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "79963a6c921f25217e91a1c75ba1e55b6d6c376b",
-          "lastSyncedAt": "2026-12-17T12:48:29.613Z"
+          "lastSyncedAt": "2026-12-17T13:01:49.284Z"
         }
       ]
     },
