@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T21:49:39.110Z",
+  "updatedAt": "2026-12-16T21:50:45.406Z",
   "problems": [
     {
       "frontendId": "11",
@@ -184,6 +184,26 @@
           "path": "0344-reverse-string/0344-reverse-string.cpp",
           "sha": "40288a23123ba375143f4693ecf0e86096967b96",
           "lastSyncedAt": "2026-12-16T21:11:48.617Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0658-find-k-closest-elements.cpp",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.cpp",
+          "sha": "5d1a0ed624568e2a7d512224b1a4da035f5dc014",
+          "lastSyncedAt": "2026-12-16T21:50:45.406Z"
         }
       ]
     },
