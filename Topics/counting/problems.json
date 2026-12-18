@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-16T21:40:09.315Z",
+  "updatedAt": "2026-12-18T14:10:42.671Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "0169-majority-element/0169-majority-element.cpp",
+          "sha": "932e3b175bf8c8df0faed2ac0fa71786bedf05ad",
+          "lastSyncedAt": "2026-12-18T14:10:42.671Z"
+        }
+      ]
+    },
     {
       "frontendId": "992",
       "title": "Subarrays with K Different Integers",
