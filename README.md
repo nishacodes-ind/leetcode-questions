@@ -6,50 +6,53 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
+| 3 | 3 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 1 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
+| 2026-12-18 | 2 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 100% |
-| Binary Search | 1 | 100% |
-| Hash Table | 1 | 100% |
-| Sorting | 1 | 100% |
-| Two Pointers | 1 | 100% |
+| Array | 3 | 100% |
+| Two Pointers | 3 | 100% |
+| Binary Search | 2 | 67% |
+| Hash Table | 2 | 67% |
+| Sorting | 2 | 67% |
+| String | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 87 |
+| [Array](Topics/array/) | 90 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 36 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
+| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 15 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
-| [Counting](Topics/counting/) | 5 |
+| [Counting](Topics/counting/) | 6 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 27 |
 | [Design](Topics/design/) | 2 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 22 |
 | [Enumeration](Topics/enumeration/) | 5 |
@@ -60,7 +63,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 39 |
+| [Hash Table](Topics/hash-table/) | 40 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -81,13 +84,13 @@ Collection of LeetCode questions to ace the coding interview!
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 19 |
-| [Sorting](Topics/sorting/) | 22 |
+| [Sorting](Topics/sorting/) | 23 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 20 |
-| [String](Topics/string/) | 46 |
+| [String](Topics/string/) | 47 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 36 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 23 |
+| [Two Pointers](Topics/two-pointers/) | 24 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
 <!---LeetHub Summary End-->
