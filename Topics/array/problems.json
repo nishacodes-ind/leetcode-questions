@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T17:37:56.814Z",
+  "updatedAt": "2026-12-19T18:41:29.164Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1244,6 +1244,26 @@
           "path": "2029-stone-game-ix/2029-stone-game-ix.cpp",
           "sha": "90ff7135a7ec37e5e9609076fccf82b521bec746",
           "lastSyncedAt": "2026-12-16T21:22:30.038Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2149-rearrange-array-elements-by-sign.cpp",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
+          "sha": "bd961938c49686bc6ca414be3fe5c15c655f39fe",
+          "lastSyncedAt": "2026-12-19T18:41:29.164Z"
         }
       ]
     },
