@@ -37,7 +37,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 95 |
+| [Array](Topics/array/) | 96 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
