@@ -6,36 +6,38 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 2 |
+| 1 days | 2 days | 3 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-18 | 2 |
 | 2026-12-19 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 100% |
-| Two Pointers | 3 | 100% |
-| Binary Search | 2 | 67% |
-| Hash Table | 2 | 67% |
-| Sorting | 2 | 67% |
-| String | 1 | 33% |
+| Array | 4 | 100% |
+| Two Pointers | 3 | 75% |
+| Binary Search | 2 | 50% |
+| Hash Table | 2 | 50% |
+| Sorting | 2 | 50% |
+| Dynamic Programming | 1 | 25% |
+| String | 1 | 25% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 93 |
+| [Array](Topics/array/) | 95 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -54,7 +56,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 23 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
 | [Enumeration](Topics/enumeration/) | 5 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
@@ -63,7 +65,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 40 |
+| [Hash Table](Topics/hash-table/) | 41 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -71,7 +73,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 40 |
-| [Matrix](Topics/matrix/) | 7 |
+| [Matrix](Topics/matrix/) | 8 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 4 |
