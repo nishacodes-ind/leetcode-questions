@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T11:26:05.785Z",
+  "updatedAt": "2026-12-22T12:20:29.841Z",
   "problems": [
     {
       "frontendId": "1",
@@ -23,7 +23,7 @@
           "filename": "0001-two-sum.cpp",
           "path": "0001-two-sum/0001-two-sum.cpp",
           "sha": "14afc452d036b174e26e108afaf147bffcb927e3",
-          "lastSyncedAt": "2026-12-16T21:55:32.393Z"
+          "lastSyncedAt": "2026-12-22T12:20:29.841Z"
         }
       ]
     },
