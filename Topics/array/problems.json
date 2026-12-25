@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T12:20:29.841Z",
+  "updatedAt": "2026-12-25T08:24:38.400Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "0051-n-queens/0051-n-queens.cpp",
           "sha": "2542a75a7711cdbd542b927eec05798ee65e58ae",
           "lastSyncedAt": "2026-12-16T21:48:09.632Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0053-maximum-subarray.cpp",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
+          "sha": "9a44297cc4156147abdca3bf32bd69e4d73af12c",
+          "lastSyncedAt": "2026-12-25T08:24:38.400Z"
         }
       ]
     },
