@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T11:51:35.491Z",
+  "updatedAt": "2026-12-26T09:01:39.962Z",
   "problems": [
     {
       "frontendId": "54",
@@ -104,6 +104,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "97a31cb512a12b548a6da7c1fe72b19c233e0126",
           "lastSyncedAt": "2026-12-16T21:14:32.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "7bf6807c796fcfb25960cd42377556769565dfdb",
+          "lastSyncedAt": "2026-12-26T09:01:39.962Z"
         }
       ]
     },
