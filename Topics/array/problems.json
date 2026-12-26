@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T09:01:39.962Z",
+  "updatedAt": "2026-12-26T09:34:53.075Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.cpp",
           "sha": "bcbb4d581f28a0613ba8d311dc42014846976d9e",
           "lastSyncedAt": "2026-12-16T21:54:19.162Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "229",
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "problemName": "0229-majority-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
+      "folderPath": "0229-majority-element-ii/",
+      "readmePath": "0229-majority-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0229-majority-element-ii.cpp",
+          "path": "0229-majority-element-ii/0229-majority-element-ii.cpp",
+          "sha": "5ce71a788f600b0feae66cb67ccbd8ce9d36e972",
+          "lastSyncedAt": "2026-12-26T09:34:53.075Z"
         }
       ]
     },
