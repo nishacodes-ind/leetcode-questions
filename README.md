@@ -6,57 +6,59 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 3 |
+| 1 days | 2 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-18 | 2 |
 | 2026-12-19 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 100% |
-| Two Pointers | 3 | 75% |
-| Binary Search | 2 | 50% |
-| Hash Table | 2 | 50% |
-| Sorting | 2 | 50% |
-| Dynamic Programming | 1 | 25% |
-| String | 1 | 25% |
+| Array | 5 | 100% |
+| Hash Table | 3 | 60% |
+| Sorting | 3 | 60% |
+| Two Pointers | 3 | 60% |
+| Binary Search | 2 | 40% |
+| Dynamic Programming | 1 | 20% |
+| Simulation | 1 | 20% |
+| String | 1 | 20% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 96 |
+| [Array](Topics/array/) | 99 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 36 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
-| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
+| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 15 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
-| [Counting](Topics/counting/) | 6 |
+| [Counting](Topics/counting/) | 7 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 27 |
 | [Design](Topics/design/) | 2 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 5 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
@@ -65,7 +67,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 41 |
+| [Hash Table](Topics/hash-table/) | 43 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -84,9 +86,9 @@ Collection of LeetCode questions to ace the coding interview!
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 19 |
-| [Sorting](Topics/sorting/) | 23 |
+| [Sorting](Topics/sorting/) | 25 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 20 |
 | [String](Topics/string/) | 47 |
