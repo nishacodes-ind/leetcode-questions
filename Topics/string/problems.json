@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T17:37:56.814Z",
+  "updatedAt": "2026-12-27T10:52:12.597Z",
   "problems": [
     {
       "frontendId": "3",
@@ -904,6 +904,26 @@
           "path": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.cpp",
           "sha": "f9ed452f6a6705727bf6f01c1398b1518d31c788",
           "lastSyncedAt": "2026-12-16T21:53:02.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "cb7372d65ff5239dbe29578f4202129b9e7f7a2c",
+          "lastSyncedAt": "2026-12-27T10:52:12.597Z"
         }
       ]
     },
