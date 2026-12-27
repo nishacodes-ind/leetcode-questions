@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 5 | 5 | 0 | 0 |
+| 6 | 6 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 4 |
+| 2 days | 2 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -20,19 +20,21 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-19 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 100% |
-| Hash Table | 3 | 60% |
-| Sorting | 3 | 60% |
-| Two Pointers | 3 | 60% |
-| Binary Search | 2 | 40% |
-| Dynamic Programming | 1 | 20% |
-| Simulation | 1 | 20% |
-| String | 1 | 20% |
+| Array | 5 | 83% |
+| Hash Table | 3 | 50% |
+| Sorting | 3 | 50% |
+| Two Pointers | 3 | 50% |
+| Binary Search | 2 | 33% |
+| Simulation | 2 | 33% |
+| String | 2 | 33% |
+| Dynamic Programming | 1 | 17% |
+| Math | 1 | 17% |
 
 ## Topics
 
@@ -74,7 +76,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Linked List](Topics/linked-list/) | 7 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 40 |
+| [Math](Topics/math/) | 41 |
 | [Matrix](Topics/matrix/) | 8 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
@@ -86,12 +88,12 @@ Collection of LeetCode questions to ace the coding interview!
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
-| [Simulation](Topics/simulation/) | 7 |
+| [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 19 |
 | [Sorting](Topics/sorting/) | 25 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 20 |
-| [String](Topics/string/) | 47 |
+| [String](Topics/string/) | 48 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 36 |
 | [Trie](Topics/trie/) | 1 |
