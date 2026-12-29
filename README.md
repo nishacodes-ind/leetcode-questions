@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 6 | 6 | 0 | 0 |
+| 7 | 6 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 5 |
+| 1 days | 2 days | 6 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,27 +21,28 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-21 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 83% |
-| Hash Table | 3 | 50% |
-| Sorting | 3 | 50% |
-| Two Pointers | 3 | 50% |
-| Binary Search | 2 | 33% |
-| Simulation | 2 | 33% |
-| String | 2 | 33% |
-| Dynamic Programming | 1 | 17% |
-| Math | 1 | 17% |
+| Array | 6 | 86% |
+| Hash Table | 3 | 43% |
+| Sorting | 3 | 43% |
+| Two Pointers | 3 | 43% |
+| Binary Search | 2 | 29% |
+| Dynamic Programming | 2 | 29% |
+| Simulation | 2 | 29% |
+| String | 2 | 29% |
+| Math | 1 | 14% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 99 |
+| [Array](Topics/array/) | 100 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -60,7 +61,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 5 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
