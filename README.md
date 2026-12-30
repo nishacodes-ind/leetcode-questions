@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 6 | 1 | 0 |
+| 8 | 7 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 6 |
+| 2 days | 2 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,27 +22,29 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 86% |
-| Hash Table | 3 | 43% |
-| Sorting | 3 | 43% |
-| Two Pointers | 3 | 43% |
-| Binary Search | 2 | 29% |
-| Dynamic Programming | 2 | 29% |
-| Simulation | 2 | 29% |
-| String | 2 | 29% |
-| Math | 1 | 14% |
+| Array | 7 | 88% |
+| Hash Table | 4 | 50% |
+| Sorting | 3 | 38% |
+| String | 3 | 38% |
+| Two Pointers | 3 | 38% |
+| Binary Search | 2 | 25% |
+| Dynamic Programming | 2 | 25% |
+| Simulation | 2 | 25% |
+| Counting | 1 | 13% |
+| Math | 1 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 100 |
+| [Array](Topics/array/) | 101 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
