@@ -5,8 +5,28 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-16T21:31:35.717Z",
+  "updatedAt": "2026-12-31T14:57:33.832Z",
   "problems": [
+    {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "problemName": "1791-find-center-of-star-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "folderPath": "1791-find-center-of-star-graph/",
+      "readmePath": "1791-find-center-of-star-graph/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1791-find-center-of-star-graph.cpp",
+          "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp",
+          "sha": "dc7979ea63a37a1afaef15459055b9c7ec6b2fea",
+          "lastSyncedAt": "2026-12-31T14:57:33.832Z"
+        }
+      ]
+    },
     {
       "frontendId": "3310",
       "title": "Remove Methods From Project",
