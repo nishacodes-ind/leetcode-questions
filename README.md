@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 7 | 1 | 0 |
+| 9 | 8 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 7 |
+| 3 days | 3 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,21 +23,22 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-27 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 88% |
-| Hash Table | 4 | 50% |
-| Sorting | 3 | 38% |
-| String | 3 | 38% |
-| Two Pointers | 3 | 38% |
-| Binary Search | 2 | 25% |
-| Dynamic Programming | 2 | 25% |
-| Simulation | 2 | 25% |
-| Counting | 1 | 13% |
-| Math | 1 | 13% |
+| Array | 7 | 78% |
+| Hash Table | 4 | 44% |
+| Sorting | 3 | 33% |
+| String | 3 | 33% |
+| Two Pointers | 3 | 33% |
+| Binary Search | 2 | 22% |
+| Dynamic Programming | 2 | 22% |
+| Simulation | 2 | 22% |
+| Counting | 1 | 11% |
+| Graph Theory | 1 | 11% |
 
 ## Topics
 
@@ -69,7 +70,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 9 |
 | [Geometry](Topics/geometry/) | 2 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
 | [Hash Table](Topics/hash-table/) | 43 |
