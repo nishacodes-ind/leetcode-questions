@@ -73,7 +73,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 44 |
+| [Hash Table](Topics/hash-table/) | 45 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -94,10 +94,10 @@ Collection of LeetCode questions to ace the coding interview!
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 19 |
-| [Sorting](Topics/sorting/) | 26 |
+| [Sorting](Topics/sorting/) | 27 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 20 |
-| [String](Topics/string/) | 48 |
+| [String](Topics/string/) | 49 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 36 |
 | [Trie](Topics/trie/) | 1 |
