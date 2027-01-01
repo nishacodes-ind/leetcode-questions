@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:29:29.018Z",
+  "updatedAt": "2027-01-01T09:51:35.368Z",
   "problems": [
     {
       "frontendId": "1",
@@ -644,6 +644,26 @@
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.cpp",
           "sha": "bcbb4d581f28a0613ba8d311dc42014846976d9e",
           "lastSyncedAt": "2026-12-16T21:54:19.162Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0217-contains-duplicate.cpp",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
+          "sha": "e6a9ae5fcd9879389c30ed9b638cba66f461f190",
+          "lastSyncedAt": "2027-01-01T09:51:35.368Z"
         }
       ]
     },
