@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-26T09:34:53.075Z",
+  "updatedAt": "2027-01-01T09:51:35.368Z",
   "problems": [
     {
       "frontendId": "15",
@@ -64,6 +64,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "932e3b175bf8c8df0faed2ac0fa71786bedf05ad",
           "lastSyncedAt": "2026-12-18T14:10:42.671Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0217-contains-duplicate.cpp",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
+          "sha": "e6a9ae5fcd9879389c30ed9b638cba66f461f190",
+          "lastSyncedAt": "2027-01-01T09:51:35.368Z"
         }
       ]
     },
