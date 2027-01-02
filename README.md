@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 8 | 1 | 0 |
+| 10 | 9 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 3 days | 8 |
+| 1 days | 3 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -24,21 +24,22 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 78% |
-| Hash Table | 4 | 44% |
-| Sorting | 3 | 33% |
-| String | 3 | 33% |
-| Two Pointers | 3 | 33% |
-| Binary Search | 2 | 22% |
-| Dynamic Programming | 2 | 22% |
-| Simulation | 2 | 22% |
-| Counting | 1 | 11% |
-| Graph Theory | 1 | 11% |
+| Array | 7 | 70% |
+| Hash Table | 5 | 50% |
+| String | 4 | 40% |
+| Sorting | 3 | 30% |
+| Two Pointers | 3 | 30% |
+| Binary Search | 2 | 20% |
+| Dynamic Programming | 2 | 20% |
+| Simulation | 2 | 20% |
+| Counting | 1 | 10% |
+| Graph Theory | 1 | 10% |
 
 ## Topics
 
@@ -73,7 +74,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 45 |
+| [Hash Table](Topics/hash-table/) | 46 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -97,7 +98,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Sorting](Topics/sorting/) | 27 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 20 |
-| [String](Topics/string/) | 49 |
+| [String](Topics/string/) | 50 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 36 |
 | [Trie](Topics/trie/) | 1 |
