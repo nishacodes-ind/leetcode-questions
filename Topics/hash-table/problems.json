@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-02T12:58:24.819Z",
+  "updatedAt": "2027-01-02T13:49:39.812Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0106-construct-binary-tree-from-inorder-and-postorder-traversal/0106-construct-binary-tree-from-inorder-and-postorder-traversal.cpp",
           "sha": "c60ccd03a93513e78134a9baa095d2b1606a6c6d",
           "lastSyncedAt": "2026-12-16T21:35:38.118Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "0128-longest-consecutive-sequence/",
+      "readmePath": "0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0128-longest-consecutive-sequence.cpp",
+          "path": "0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp",
+          "sha": "e5ebbb90649828e2e54a47b9eeed74020b960319",
+          "lastSyncedAt": "2027-01-02T13:49:39.812Z"
         }
       ]
     },
