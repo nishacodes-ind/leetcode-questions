@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview!
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 9 | 1 | 0 |
+| 11 | 9 | 2 | 0 |
 
 ## Activity
 
@@ -24,29 +24,29 @@ Collection of LeetCode questions to ace the coding interview!
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 1 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 70% |
-| Hash Table | 5 | 50% |
-| String | 4 | 40% |
-| Sorting | 3 | 30% |
-| Two Pointers | 3 | 30% |
-| Binary Search | 2 | 20% |
-| Dynamic Programming | 2 | 20% |
-| Simulation | 2 | 20% |
-| Counting | 1 | 10% |
-| Graph Theory | 1 | 10% |
+| Array | 8 | 73% |
+| Hash Table | 6 | 55% |
+| String | 4 | 36% |
+| Sorting | 3 | 27% |
+| Two Pointers | 3 | 27% |
+| Binary Search | 2 | 18% |
+| Dynamic Programming | 2 | 18% |
+| Simulation | 2 | 18% |
+| Counting | 1 | 9% |
+| Graph Theory | 1 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 102 |
+| [Array](Topics/array/) | 103 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -74,7 +74,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 17 |
-| [Hash Table](Topics/hash-table/) | 46 |
+| [Hash Table](Topics/hash-table/) | 47 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Iterator](Topics/iterator/) | 1 |
@@ -103,5 +103,6 @@ Collection of LeetCode questions to ace the coding interview!
 | [Tree](Topics/tree/) | 36 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 25 |
+| [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
 <!---LeetHub Summary End-->
