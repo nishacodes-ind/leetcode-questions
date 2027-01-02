@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T10:03:17.926Z",
+  "updatedAt": "2027-01-02T10:02:54.665Z",
   "problems": [
     {
       "frontendId": "3",
@@ -584,6 +584,26 @@
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.cpp",
           "sha": "8cbfb7d6684ddc9cf27b0d17bf653c598cd2ff12",
           "lastSyncedAt": "2026-12-31T15:18:21.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "1796-second-largest-digit-in-a-string/",
+      "readmePath": "1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1796-second-largest-digit-in-a-string.cpp",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.cpp",
+          "sha": "e30fce288b0afc52d6823c409f16b0c65482cc08",
+          "lastSyncedAt": "2027-01-02T10:02:54.665Z"
         }
       ]
     },
